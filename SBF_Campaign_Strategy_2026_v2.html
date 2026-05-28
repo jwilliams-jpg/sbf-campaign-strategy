@@ -1,0 +1,2568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shepherd Boy Farms | 10-Year Anniversary + 4th of July Campaign Strategy</title>
+<style>
+/* =====================
+   BRAND FONTS (CDN)
+   ===================== */
+@font-face {
+  font-family: 'OpenSans';
+  src: url('https://cdn.shopify.com/s/files/1/0884/4836/8926/files/OpenSans-Regular.woff2?v=1770921757') format('woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'OpenSans';
+  src: url('https://cdn.shopify.com/s/files/1/0884/4836/8926/files/OpenSans-Bold.woff2?v=1770921757') format('woff2');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'OpenSansCond';
+  src: url('https://cdn.shopify.com/s/files/1/0884/4836/8926/files/OpenSans-CondBold.woff2?v=1770921757') format('woff2');
+  font-weight: 700;
+}
+@font-face {
+  font-family: 'AlwaysTogether';
+  src: url('https://cdn.shopify.com/s/files/1/0884/4836/8926/files/Always_Together.woff2?v=1770921757') format('woff2');
+  font-weight: 400;
+}
+@font-face {
+  font-family: 'Victor';
+  src: url('https://cdn.shopify.com/s/files/1/0884/4836/8926/files/Victor.woff2?v=1770920129') format('woff2');
+  font-weight: 400;
+}
+
+/* =====================
+   BRAND COLOR TOKENS
+   APPROVED PALETTE ONLY
+   ===================== */
+:root {
+  --port-gore:   #1D1A4D;   /* darkest navy - primary bg */
+  --bay-of-many: #2D3C88;   /* brand blue - headers, CTAs */
+  --picton-blue: #52A6DA;   /* sky blue - accents, tags */
+  --killarney:   #2C673D;   /* dark green - success, nature */
+  --alabaster:   #F9F9F9;   /* near white - backgrounds */
+  --mine-shaft:  #2D2D2B;   /* near black - body text */
+
+  /* Functional aliases */
+  --bg:          #F9F9F9;
+  --text:        #2D2D2B;
+  --primary:     #2D3C88;
+  --dark:        #1D1A4D;
+  --accent:      #52A6DA;
+  --green:       #2C673D;
+  --white:       #FFFFFF;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'OpenSans', sans-serif;
+  font-weight: 400;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.7;
+}
+
+/* =====================
+   STICKY HEADER
+   ===================== */
+.site-header {
+  background: var(--port-gore);
+  padding: 18px 36px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  position: sticky;
+  top: 0;
+  z-index: 200;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.35);
+  border-bottom: 3px solid var(--bay-of-many);
+}
+.site-header .brand {
+  font-family: 'OpenSansCond', sans-serif;
+  color: var(--alabaster);
+  font-size: 18px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.site-header .subtitle {
+  color: var(--picton-blue);
+  font-size: 12px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.header-badge {
+  margin-left: auto;
+  background: var(--killarney);
+  color: var(--alabaster);
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 16px;
+  border-radius: 3px;
+}
+.header-dates {
+  background: var(--bay-of-many);
+  color: var(--alabaster);
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 6px 14px;
+  border-radius: 3px;
+}
+
+/* =====================
+   LAYOUT
+   ===================== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* =====================
+   SIDEBAR
+   ===================== */
+.sidebar {
+  width: 248px;
+  min-width: 248px;
+  background: var(--port-gore);
+  position: sticky;
+  top: 61px;
+  height: calc(100vh - 61px);
+  overflow-y: auto;
+  padding: 16px 0 32px;
+}
+.sidebar::-webkit-scrollbar { width: 3px; }
+.sidebar::-webkit-scrollbar-thumb { background: var(--bay-of-many); border-radius: 2px; }
+
+.nav-label {
+  color: var(--picton-blue);
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  padding: 18px 18px 6px;
+  border-top: 1px solid rgba(255,255,255,0.06);
+  margin-top: 8px;
+}
+.nav-label:first-child { border-top: none; margin-top: 0; }
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255,255,255,0.7);
+  text-decoration: none;
+  font-size: 12px;
+  font-weight: 400;
+  padding: 7px 18px;
+  border-left: 3px solid transparent;
+  transition: all 0.15s;
+  line-height: 1.3;
+}
+.sidebar a:hover {
+  color: var(--alabaster);
+  border-left-color: var(--picton-blue);
+  background: rgba(82,166,218,0.08);
+}
+.sidebar a .num {
+  font-family: 'OpenSansCond', sans-serif;
+  font-weight: 700;
+  color: var(--picton-blue);
+  font-size: 11px;
+  min-width: 20px;
+}
+
+/* =====================
+   MAIN CONTENT
+   ===================== */
+.main {
+  flex: 1;
+  padding: 40px 44px;
+  max-width: 940px;
+  min-width: 0;
+}
+
+/* =====================
+   CAMPAIGN HERO
+   ===================== */
+.campaign-hero {
+  background: var(--port-gore);
+  border-radius: 10px;
+  padding: 52px 48px;
+  margin-bottom: 48px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(82,166,218,0.2);
+}
+.campaign-hero::before {
+  content: '';
+  position: absolute;
+  top: -60px; right: -60px;
+  width: 320px; height: 320px;
+  background: radial-gradient(circle, rgba(82,166,218,0.12) 0%, transparent 65%);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.campaign-hero::after {
+  content: '10';
+  position: absolute;
+  right: 32px; bottom: -28px;
+  font-family: 'Victor', sans-serif;
+  font-size: 220px;
+  color: rgba(255,255,255,0.03);
+  line-height: 1;
+  pointer-events: none;
+}
+.hero-eyebrow {
+  font-family: 'AlwaysTogether', sans-serif;
+  font-size: 26px;
+  color: var(--picton-blue);
+  margin-bottom: 10px;
+  display: block;
+}
+.campaign-hero h1 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 46px;
+  font-weight: 700;
+  color: var(--alabaster);
+  line-height: 1.1;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 16px;
+}
+.campaign-hero h1 span { color: var(--picton-blue); }
+.campaign-hero p {
+  color: rgba(255,255,255,0.72);
+  font-size: 15px;
+  max-width: 540px;
+  line-height: 1.75;
+}
+.hero-date-bar {
+  display: flex;
+  gap: 0;
+  margin-top: 28px;
+  background: rgba(255,255,255,0.06);
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid rgba(255,255,255,0.08);
+  max-width: 500px;
+}
+.hero-date-item {
+  flex: 1;
+  padding: 14px 18px;
+  text-align: center;
+  border-right: 1px solid rgba(255,255,255,0.08);
+}
+.hero-date-item:last-child { border-right: none; }
+.hero-date-item .d-val {
+  font-family: 'Victor', sans-serif;
+  font-size: 22px;
+  color: var(--picton-blue);
+  display: block;
+}
+.hero-date-item .d-lbl {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: rgba(255,255,255,0.5);
+  margin-top: 2px;
+}
+
+/* =====================
+   SECTION WRAPPER
+   ===================== */
+.section {
+  margin-bottom: 60px;
+  scroll-margin-top: 90px;
+}
+.section-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 2px solid rgba(45,60,136,0.18);
+}
+.section-num {
+  font-family: 'Victor', sans-serif;
+  font-size: 17px;
+  color: var(--alabaster);
+  width: 40px;
+  height: 40px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.num-navy  { background: var(--port-gore); border: 1px solid var(--bay-of-many); }
+.num-blue  { background: var(--bay-of-many); }
+.num-green { background: var(--killarney); }
+.num-sky   { background: var(--picton-blue); }
+.num-dark  { background: var(--mine-shaft); }
+
+.section-title {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--port-gore);
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.section-desc {
+  color: #777;
+  font-size: 13px;
+  margin-top: 4px;
+  font-style: italic;
+  font-family: 'OpenSans', sans-serif;
+}
+
+/* =====================
+   CARDS
+   ===================== */
+.card {
+  background: var(--white);
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.07);
+  border: 1px solid rgba(0,0,0,0.07);
+}
+.card.hero-card {
+  border-left: 4px solid var(--bay-of-many);
+  background: linear-gradient(to right, rgba(45,60,136,0.04), var(--white));
+}
+.card.winner-card {
+  border-left: 4px solid var(--killarney);
+  background: linear-gradient(to right, rgba(44,103,61,0.05), var(--white));
+}
+.card.sky-card {
+  border-left: 4px solid var(--picton-blue);
+  background: linear-gradient(to right, rgba(82,166,218,0.06), var(--white));
+}
+.card.dark-card {
+  background: var(--port-gore);
+  border: 1px solid rgba(82,166,218,0.2);
+  color: var(--alabaster);
+}
+.card h3 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--port-gore);
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+.card.dark-card h3 { color: var(--picton-blue); }
+.card h4 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bay-of-many);
+  margin-bottom: 8px;
+}
+.card.dark-card h4 { color: rgba(255,255,255,0.5); }
+.card p { font-size: 14px; line-height: 1.7; color: #444; }
+.card.dark-card p { color: rgba(255,255,255,0.82); }
+
+.card-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+.card-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+/* =====================
+   TAGS / BADGES
+   ===================== */
+.tag {
+  display: inline-block;
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 3px 10px;
+  border-radius: 3px;
+  margin: 0 4px 6px 0;
+}
+.tag-blue  { background: rgba(45,60,136,0.1);  color: var(--bay-of-many); }
+.tag-green { background: rgba(44,103,61,0.12);  color: var(--killarney); }
+.tag-sky   { background: rgba(82,166,218,0.15); color: #1a6a99; }
+.tag-dark  { background: var(--port-gore); color: var(--alabaster); }
+
+/* =====================
+   COPY BOXES
+   ===================== */
+.copy-box {
+  background: rgba(45,60,136,0.05);
+  border-left: 3px solid var(--bay-of-many);
+  border-radius: 0 6px 6px 0;
+  padding: 14px 18px;
+  margin: 10px 0;
+  font-size: 13px;
+  color: var(--port-gore);
+  line-height: 1.75;
+  position: relative;
+}
+.copy-box::after {
+  content: 'COPY';
+  position: absolute;
+  top: 6px; right: 10px;
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: var(--bay-of-many);
+  opacity: 0.45;
+}
+.copy-box.green-copy { background: rgba(44,103,61,0.05); border-left-color: var(--killarney); }
+.copy-box.green-copy::after { color: var(--killarney); }
+.copy-box.sky-copy { background: rgba(82,166,218,0.07); border-left-color: var(--picton-blue); }
+.copy-box.sky-copy::after { color: var(--picton-blue); }
+.copy-box strong {
+  font-weight: 700;
+  display: block;
+  margin-bottom: 4px;
+  color: var(--port-gore);
+}
+
+/* =====================
+   LISTS
+   ===================== */
+ul.nice, ol.nice {
+  padding-left: 20px;
+  margin: 8px 0;
+}
+ul.nice li, ol.nice li {
+  font-size: 13px;
+  line-height: 1.7;
+  margin-bottom: 5px;
+  color: #444;
+}
+ul.nice li strong, ol.nice li strong { color: var(--port-gore); }
+
+/* =====================
+   TABLES
+   ===================== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin: 14px 0;
+  background: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+th {
+  background: var(--port-gore);
+  color: var(--alabaster);
+  padding: 10px 14px;
+  text-align: left;
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #f0f0f0;
+  color: #444;
+  line-height: 1.5;
+  vertical-align: top;
+}
+tr:last-child td { border-bottom: none; }
+tr:nth-child(even) td { background: #fafafa; }
+
+/* =====================
+   HIGHLIGHT / DARK BOXES
+   ===================== */
+.highlight-box {
+  background: var(--port-gore);
+  color: var(--alabaster);
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 16px 0;
+  border: 1px solid rgba(82,166,218,0.2);
+}
+.highlight-box h3 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--picton-blue);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+.highlight-box p, .highlight-box li {
+  color: rgba(255,255,255,0.82);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.highlight-box ul { padding-left: 18px; margin-top: 8px; }
+
+.green-box {
+  background: var(--killarney);
+  color: var(--alabaster);
+  border-radius: 8px;
+  padding: 22px 26px;
+  margin: 16px 0;
+}
+.green-box h3 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--alabaster);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 10px;
+}
+.green-box p, .green-box li {
+  color: rgba(255,255,255,0.88);
+  font-size: 13px;
+  line-height: 1.75;
+}
+.green-box ul { padding-left: 18px; margin-top: 8px; }
+
+/* =====================
+   DISCOUNT TIERS
+   ===================== */
+.discount-tier {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  background: var(--white);
+  border: 1px solid rgba(0,0,0,0.08);
+  border-radius: 8px;
+  padding: 18px 22px;
+  margin-bottom: 12px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+}
+.discount-tier.tier-hero {
+  background: var(--port-gore);
+  border-color: var(--bay-of-many);
+}
+.tier-pct {
+  font-family: 'Victor', sans-serif;
+  font-size: 48px;
+  line-height: 1;
+  color: var(--bay-of-many);
+  min-width: 90px;
+  text-align: center;
+}
+.discount-tier.tier-hero .tier-pct { color: var(--picton-blue); }
+.tier-info { flex: 1; }
+.tier-info h4 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--port-gore);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: 4px;
+}
+.discount-tier.tier-hero .tier-info h4 { color: var(--alabaster); }
+.tier-info p { font-size: 13px; color: #555; line-height: 1.5; }
+.discount-tier.tier-hero .tier-info p { color: rgba(255,255,255,0.72); }
+.tier-badge {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+.badge-green { background: var(--killarney); color: var(--alabaster); }
+.badge-sky   { background: var(--picton-blue); color: var(--alabaster); }
+.badge-blue  { background: var(--bay-of-many); color: var(--alabaster); }
+
+/* =====================
+   PROMO CODES
+   ===================== */
+.promo-wrap { display: flex; flex-wrap: wrap; gap: 10px; margin: 12px 0; }
+.promo-badge {
+  display: inline-block;
+  background: var(--mine-shaft);
+  color: var(--picton-blue);
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  padding: 10px 18px;
+  border-radius: 6px;
+  text-transform: uppercase;
+  border: 1px solid rgba(82,166,218,0.3);
+}
+
+/* =====================
+   ALERT / WARN BOXES
+   ===================== */
+.warn-box {
+  background: rgba(45,60,136,0.06);
+  border: 1px solid rgba(45,60,136,0.2);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 10px 0;
+  font-size: 13px;
+  color: var(--port-gore);
+}
+.warn-box strong { font-weight: 700; display: block; margin-bottom: 3px; }
+.safe-box {
+  background: rgba(44,103,61,0.08);
+  border: 1px solid rgba(44,103,61,0.25);
+  border-radius: 6px;
+  padding: 14px 18px;
+  margin: 10px 0;
+  font-size: 13px;
+  color: var(--killarney);
+}
+.safe-box strong { font-weight: 700; display: block; margin-bottom: 3px; }
+
+/* =====================
+   EMAIL CARDS
+   ===================== */
+.email-card {
+  background: var(--white);
+  border: 1px solid #e0e6f0;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 14px;
+}
+.email-header {
+  background: var(--bay-of-many);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.email-header.green-hdr { background: var(--killarney); }
+.email-header.dark-hdr  { background: var(--port-gore); }
+.email-num {
+  background: rgba(255,255,255,0.2);
+  color: var(--alabaster);
+  font-family: 'Victor', sans-serif;
+  font-size: 14px;
+  width: 28px; height: 28px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.email-title {
+  font-family: 'OpenSansCond', sans-serif;
+  font-weight: 700;
+  font-size: 13px;
+  color: var(--alabaster);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex: 1;
+}
+.email-date-tag {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: rgba(255,255,255,0.7);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.email-body { padding: 16px 20px; }
+.email-row {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 6px 10px;
+  font-size: 13px;
+  margin-bottom: 7px;
+  align-items: start;
+}
+.email-lbl {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--bay-of-many);
+  padding-top: 1px;
+}
+.email-val { color: #444; line-height: 1.55; }
+
+/* =====================
+   TIMELINE
+   ===================== */
+.timeline-item {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.tl-dot {
+  width: 38px; height: 38px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--alabaster);
+}
+.tl-blue  { background: var(--bay-of-many); }
+.tl-green { background: var(--killarney); }
+.tl-sky   { background: var(--picton-blue); }
+.tl-dark  { background: var(--port-gore); border: 2px solid var(--bay-of-many); }
+
+.tl-content h4 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--port-gore);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 4px;
+}
+.tl-content p { font-size: 13px; color: #555; line-height: 1.65; }
+
+/* =====================
+   CHECKLIST
+   ===================== */
+.checklist-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  margin: 14px 0;
+}
+.checklist-group {
+  background: var(--white);
+  border-radius: 8px;
+  padding: 16px 18px;
+  border: 1px solid rgba(0,0,0,0.07);
+}
+.checklist-group h4 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--bay-of-many);
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid rgba(45,60,136,0.12);
+}
+.check-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  font-size: 12px;
+  color: #444;
+  margin-bottom: 5px;
+  line-height: 1.45;
+}
+.check-box {
+  width: 14px; height: 14px;
+  border: 2px solid var(--bay-of-many);
+  border-radius: 2px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+/* =====================
+   PRIORITY LIST
+   ===================== */
+.priority-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(0,0,0,0.07);
+}
+.priority-num {
+  background: var(--killarney);
+  color: var(--alabaster);
+  font-family: 'Victor', sans-serif;
+  font-size: 16px;
+  width: 32px; height: 32px;
+  border-radius: 6px;
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0;
+}
+.priority-content h4 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--port-gore);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin-bottom: 3px;
+}
+.priority-content p { font-size: 13px; color: #555; }
+
+/* =====================
+   MOCKUP CARDS
+   ===================== */
+.mockup-card {
+  background: var(--white);
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 16px;
+  border: 1px solid rgba(0,0,0,0.08);
+}
+.mockup-prev {
+  height: 160px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  text-align: center;
+}
+.mp-navy   { background: var(--port-gore); }
+.mp-blue   { background: var(--bay-of-many); }
+.mp-green  { background: var(--killarney); }
+.mp-sky    { background: var(--picton-blue); }
+.mp-light  { background: var(--alabaster); border-bottom: 1px solid #eee; }
+
+.mockup-prev h3 {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--alabaster);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  line-height: 1.2;
+  margin-bottom: 6px;
+}
+.mockup-prev h3.dark-text { color: var(--port-gore); }
+.mockup-prev p { font-size: 12px; color: rgba(255,255,255,0.65); letter-spacing: 0.1em; }
+.mockup-prev p.dark-p { color: rgba(29,26,77,0.55); }
+.mockup-info { padding: 14px 18px; }
+.mockup-title {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--port-gore);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 8px;
+}
+.spec-row {
+  display: flex;
+  gap: 8px;
+  font-size: 12px;
+  color: #555;
+  margin-bottom: 4px;
+  line-height: 1.45;
+}
+.spec-lbl {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--bay-of-many);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  min-width: 88px;
+  padding-top: 1px;
+}
+
+/* =====================
+   DIVIDER
+   ===================== */
+hr { border: none; border-top: 1px solid rgba(0,0,0,0.08); margin: 20px 0; }
+
+/* =====================
+   ANNIVERSARY BAND
+   ===================== */
+.anv-band {
+  background: var(--bay-of-many);
+  color: var(--alabaster);
+  text-align: center;
+  padding: 14px 20px;
+  border-radius: 6px;
+  margin: 16px 0;
+}
+.anv-band p {
+  font-family: 'AlwaysTogether', sans-serif;
+  font-size: 24px;
+  color: var(--alabaster);
+  line-height: 1.4;
+}
+.anv-band small {
+  font-family: 'OpenSansCond', sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: var(--picton-blue);
+  display: block;
+  margin-top: 4px;
+}
+
+/* =====================
+   RESPONSIVE
+   ===================== */
+@media (max-width: 880px) {
+  .sidebar { display: none; }
+  .main { padding: 24px 18px; max-width: 100%; }
+  .card-grid, .card-grid-3, .checklist-grid { grid-template-columns: 1fr; }
+  .campaign-hero h1 { font-size: 30px; }
+  .hero-date-bar { flex-wrap: wrap; }
+  .discount-tier { flex-direction: column; gap: 10px; }
+  .tier-pct { font-size: 36px; }
+}
+</style>
+</head>
+<body>
+
+<!-- ======== STICKY HEADER ======== -->
+<header class="site-header">
+  <div>
+    <div class="brand">Shepherd Boy Farms</div>
+    <div class="subtitle">2026 Campaign Strategy</div>
+  </div>
+  <div class="header-dates">July 1 - July 13, 2026</div>
+  <div class="header-badge">10-Year Anniversary</div>
+</header>
+
+<div class="layout">
+
+<!-- ======== SIDEBAR NAV ======== -->
+<nav class="sidebar">
+  <div class="nav-label">Campaign Foundation</div>
+  <a href="#s1"><span class="num">01</span> Campaign Big Ideas</a>
+  <a href="#s2"><span class="num">02</span> Offer Strategy</a>
+  <a href="#s3"><span class="num">03</span> Bundle Strategy</a>
+
+  <div class="nav-label">Conversion</div>
+  <a href="#s4"><span class="num">04</span> Buyer Conversion</a>
+  <a href="#s5"><span class="num">05</span> Full Funnel</a>
+
+  <div class="nav-label">Content</div>
+  <a href="#s6"><span class="num">06</span> Email Campaign (9 Emails)</a>
+  <a href="#s7"><span class="num">07</span> Social Media Plan</a>
+  <a href="#s8"><span class="num">08</span> Visual Direction</a>
+  <a href="#s9"><span class="num">09</span> Mockup Concepts</a>
+
+  <div class="nav-label">Advertising</div>
+  <a href="#s10"><span class="num">10</span> Paid Ads Strategy</a>
+
+  <div class="nav-label">Infrastructure</div>
+  <a href="#s11"><span class="num">11</span> Website Strategy</a>
+  <a href="#s12"><span class="num">12</span> Retailer Strategy</a>
+  <a href="#s13"><span class="num">13</span> Compliance Messaging</a>
+
+  <div class="nav-label">Execution</div>
+  <a href="#s14"><span class="num">14</span> Deliverables Checklist</a>
+  <a href="#s15"><span class="num">15</span> 2-Week Timeline</a>
+  <a href="#s16"><span class="num">16</span> Final Recommendation</a>
+  <a href="#s17"><span class="num">17</span> AI Image Prompts</a>
+</nav>
+
+<!-- ======== MAIN CONTENT ======== -->
+<main class="main">
+
+  <!-- HERO -->
+  <div class="campaign-hero">
+    <span class="hero-eyebrow">Proudly American. Ten Years Strong.</span>
+    <h1>Ten Years.<br><span>All American.</span></h1>
+    <p>A complete 2-week campaign built around two milestone dates. July 4th kicks it off. July 13th, our actual 10-year anniversary, closes it out. Two celebrations. One brand. The most important campaign Shepherd Boy Farms has ever run.</p>
+    <div class="hero-date-bar">
+      <div class="hero-date-item">
+        <span class="d-val">July 1</span>
+        <span class="d-lbl">Campaign Opens</span>
+      </div>
+      <div class="hero-date-item">
+        <span class="d-val">July 4</span>
+        <span class="d-lbl">Independence Flash</span>
+      </div>
+      <div class="hero-date-item">
+        <span class="d-val">July 13</span>
+        <span class="d-lbl">Anniversary Day</span>
+      </div>
+      <div class="hero-date-item">
+        <span class="d-val">10 Yrs</span>
+        <span class="d-lbl">Farm Integrity</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       SECTION 1: CAMPAIGN BIG IDEAS
+       ============================================================ -->
+  <section class="section" id="s1">
+    <div class="section-header">
+      <div class="section-num num-blue">01</div>
+      <div>
+        <div class="section-title">Campaign Big Ideas</div>
+        <div class="section-desc">5 concepts tying July 4th to the July 13th 10-year anniversary</div>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <span class="tag tag-blue">RECOMMENDED #1</span>
+      <h3>Campaign A: "Ten Years. All American."</h3>
+        <p><strong>Tagline:</strong> "Proudly American. Ten Years Strong."</p>
+      <p><strong>Tagline:</strong> "Independence Day kicks it off. Our anniversary brings it home."</p>
+      <p style="margin-top:8px;"><strong>Emotional Angle:</strong> The 4th of July represents freedom, values, and doing things the right way. Your anniversary represents ten years of living those values in every bag you produce. The campaign connects American independence to ingredient independence. Freedom from fillers. Freedom from mystery ingredients. A decade of never compromising.</p>
+      <p style="margin-top:8px;"><strong>Sales Angle:</strong> Two milestone dates = two moments to celebrate = two reasons to buy. Starts with a 4th of July flash deal. Ends with the biggest anniversary offer of the campaign on July 13th. The entire 2 weeks builds toward that final day.</p>
+      <div class="copy-box">
+        "We launched on the 4th, and we always came back on July 4th to celebrate. But this year, we have something even bigger. On July 13th, Shepherd Boy Farms turns ten. Two celebrations. One brand that's never once cut a corner. This is for every pet parent who chose real food. Thank you."
+      </div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-green">CONCEPT #2</span>
+      <h3>Campaign B: "A Decade of Doing Right"</h3>
+      <p><strong>Tagline:</strong> "Ten years. Real ingredients. Zero shortcuts."</p>
+      <p><strong>Emotional Angle:</strong> Gratitude and belonging. A love letter to the customers who found SBF before it was known. Celebrates the journey, the animals, the land, and ten years of choosing farm integrity over convenience. Powerful for loyalists and compelling to brand switchers.</p>
+      <div class="copy-box">"We started with a simple idea: your pet deserves better. Ten years later, that's still the only idea we have. This July, we're celebrating with the people who believed us first."</div>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-sky">CONCEPT #3</span>
+      <h3>Campaign C: "The Independence Collection"</h3>
+      <p><strong>Tagline:</strong> "Declare independence from fillers. Ten years of real proof."</p>
+      <p><strong>Emotional Angle:</strong> Independence Day + ingredient independence. The idea that choosing SBF is a choice to step away from processed, unrecognizable ingredients. Premium, patriotic without being kitschy. Resonates strongly with buyers leaving Stella and Chewy's, Primal, and Open Farm.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-dark">CONCEPT #4</span>
+      <h3>Campaign D: "Still Standing. Still Sourcing."</h3>
+      <p><strong>Tagline:</strong> "A decade later, we still know every ingredient by name."</p>
+      <p><strong>Emotional Angle:</strong> Confidence and authority. In 10 years, bigger brands launched, got acquired, changed formulas, had recalls. SBF didn't. This speaks directly to buyers who've been burned by brands that compromised. Quiet, authoritative, zero fluff.</p>
+    </div>
+
+    <div class="card">
+      <span class="tag tag-blue">CONCEPT #5</span>
+      <h3>Campaign E: "The Feast Worth Celebrating"</h3>
+      <p><strong>Tagline:</strong> "Every pet. Every bowl. Every reason to celebrate."</p>
+      <p><strong>Emotional Angle:</strong> Joy. Summer. Family. Pets at cookouts, running free, eating something that actually nourishes them. Lighter and warmer. Leaning into summer festivity without being cheap. Treat bundles, sampling, UGC-heavy.</p>
+    </div>
+
+    <div class="highlight-box">
+      <h3>Recommended: Lead with Campaign A + Flavor with B</h3>
+      <p>"Ten Years. All American." gives you a narrative arc across the full 2 weeks. July 4th is Act 1. July 13th — your actual anniversary — is the emotional finale. The tagline "Proudly American. Ten Years Strong." adds warmth underneath the bold headline. Together they give you time urgency, patriotic resonance, and two clear sales moments in one campaign.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 2: OFFER STRATEGY
+       ============================================================ -->
+  <section class="section" id="s2">
+    <div class="section-header">
+      <div class="section-num num-green">02</div>
+      <div>
+        <div class="section-title">Offer Strategy</div>
+        <div class="section-desc">Compelling, brand-worthy discounts across 2 weeks — not a clearance sale</div>
+      </div>
+    </div>
+
+    <div class="anv-band">
+      <p>Two milestone dates. Two big moments. One campaign that builds all the way to July 13th.</p>
+      <small>Campaign Arc: July 1 Early Access — July 4 Independence Flash — July 13 Anniversary Finale</small>
+    </div>
+
+    <!-- TIER 1 -->
+    <div class="discount-tier">
+      <div class="tier-pct">25%</div>
+      <div class="tier-info">
+        <h4>Sitewide Campaign Offer — July 1 through July 12</h4>
+        <p>25% off everything sitewide for the full 2-week campaign window. This is your core offer. Strong enough to feel exciting. Big enough to actually move buyers. Frame it as a celebration, not a sale. "We're celebrating 10 years of farm integrity — and so are your savings."</p>
+      </div>
+      <span class="tier-badge badge-blue">Core Offer</span>
+    </div>
+
+    <!-- TIER 2 -->
+    <div class="discount-tier">
+      <div class="tier-pct">30%</div>
+      <div class="tier-info">
+        <h4>Independence Day Flash — July 4th Only, 24 Hours</h4>
+        <p>Jump to 30% off everything on July 4th, one day only. This is your spike moment. It creates urgency mid-campaign. "Today only — declare independence from bad pet food." Goes live midnight July 3rd, closes midnight July 4th. Dedicated email + story push.</p>
+      </div>
+      <span class="tier-badge badge-sky">Flash Deal</span>
+    </div>
+
+    <!-- TIER 3: ANNIVERSARY FINALE -->
+    <div class="discount-tier tier-hero">
+      <div class="tier-pct">30%</div>
+      <div class="tier-info">
+        <h4>Anniversary Finale — July 13th Only</h4>
+        <p>On the actual 10-year anniversary, bring it home with 30% off sitewide + free shipping on all orders + a free anniversary insert card in every order shipped that day. This is your most emotionally loaded moment. Send a dedicated "Happy Birthday to Us" email the morning of July 13th.</p>
+      </div>
+      <span class="tier-badge badge-green">Biggest Moment</span>
+    </div>
+
+    <!-- BONUS OFFERS -->
+    <h3 style="font-family:'OpenSansCond',sans-serif; font-size:18px; color:var(--port-gore); text-transform:uppercase; letter-spacing:0.05em; margin:20px 0 12px;">Bonus Offers That Stack</h3>
+    <div class="card-grid">
+      <div class="card">
+        <h4>Free Treat Bag at $65+</h4>
+        <p>Every order over $65 gets a free bag of freeze-dried treats added automatically. No code needed. This drives AOV, introduces new customers to your treat line, and feels like a real gift — not just a percentage off.</p>
+      </div>
+      <div class="card">
+        <h4>Buy 2 Proteins, Get Treats Free</h4>
+        <p>Buy any 2 complete recipe bags and get a treat bag at zero cost. Incentivizes stocking up, increases basket size, and introduces product variety to buyers who haven't tried your treats yet.</p>
+      </div>
+      <div class="card">
+        <h4>Free Shipping on All Orders $55+</h4>
+        <p>During the campaign, drop the free shipping threshold to $55 (from whatever it normally is). This removes a major barrier for first-time buyers and makes the offer feel even more complete.</p>
+      </div>
+      <div class="card">
+        <h4>Anniversary Starter Kit: $10 Off</h4>
+        <p>New customer exclusive. "Start your SBF journey with $10 off your first order." Dollar amounts feel more tangible than percentages for first-time buyers who are on the fence about the price point.</p>
+      </div>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif; font-size:18px; color:var(--port-gore); text-transform:uppercase; letter-spacing:0.05em; margin:20px 0 12px;">Promo Codes</h3>
+    <div class="promo-wrap">
+      <span class="promo-badge">FARMINTEGRITY25</span>
+      <span class="promo-badge">JULY4SBF30</span>
+      <span class="promo-badge">TEN YEARS30</span>
+      <span class="promo-badge">DECADE10OFF</span>
+      <span class="promo-badge">NEWTOSBF</span>
+    </div>
+
+    <div class="warn-box">
+      <strong>Important:</strong> Never present the 30% flash deals as a regular ongoing discount. Each spike must feel like a one-day, limited event tied to a specific milestone — Independence Day or the anniversary. That framing protects brand value and makes the deal feel meaningful, not desperate.
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 3: BUNDLE STRATEGY
+       ============================================================ -->
+  <section class="section" id="s3">
+    <div class="section-header">
+      <div class="section-num num-sky">03</div>
+      <div>
+        <div class="section-title">Bundle Strategy</div>
+        <div class="section-desc">10 named bundles with full copy, pricing, and positioning</div>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <span class="tag tag-blue">HERO BUNDLE</span>
+      <h3>The 10-Year Anniversary Bundle</h3>
+      <p><strong>Who:</strong> Existing customers who love SBF. New buyers ready to commit. Anyone celebrating alongside you.</p>
+      <p style="margin-top:6px;"><strong>What's Inside:</strong> Best-selling complete recipe, goat milk blend, bag of freeze-dried treats, anniversary insert card, and a small sticker pack. Presented in a kraft gift box with a custom SBF belly band, tissue paper, and ribbon.</p>
+      <p style="margin-top:6px;"><strong>Price Strategy:</strong> Show the individual retail total. Show the bundle price. Highlight the savings in dollars, not just percent. "Save $18 when you bundle."</p>
+      <div class="copy-box">
+        "Ten years of farm integrity. In one box. Our most meaningful products — the complete recipe, the goat milk blend, and the treats your pet will never stop asking for — brought together as a thank you to everyone who's been part of this journey. Available only through July 13th."
+      </div>
+      <p style="margin-top:6px;"><strong>Upsells:</strong> Add a second treat flavor for $X more. Add a second goat milk SKU. Ship it as a gift to another pet parent.</p>
+    </div>
+
+    <div class="card sky-card">
+      <span class="tag tag-sky">4TH OF JULY</span>
+      <h3>The Independence Bundle</h3>
+      <p><strong>Who:</strong> July 4th buyers. Holiday shoppers. Anyone motivated by a time-limited patriotic moment.</p>
+      <p style="margin-top:6px;"><strong>What's Inside:</strong> Best-selling protein complete recipe, freeze-dried treats, a mini goat milk sample. Custom insert card with Independence Day + 10-year messaging. No cartoon patriotism. Clean, premium, confident.</p>
+      <div class="copy-box">"Declare independence from mystery ingredients. This July 4th, choose a brand that's spent ten years building trust through farm integrity. Real ingredients. Real sourcing. Nothing to hide."</div>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <span class="tag tag-blue">DOG STARTER</span>
+        <h3>The Real Food Starter (Dog)</h3>
+        <p><strong>Who:</strong> Kibble-to-freeze-dried switchers. First purchase, lowest risk.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> One complete recipe (smallest available size), treats, goat milk blend, "how to transition" insert card.</p>
+        <div class="copy-box" style="margin-top:8px;">"Not sure where to start? Start here. Everything you need to introduce your dog to real, freeze-dried nutrition. No guesswork. Just real food."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-sky">CAT STARTER</span>
+        <h3>The Real Food Starter (Cat)</h3>
+        <p><strong>Who:</strong> Cat owners switching from wet food or kibble. Picky cats.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Cat-specific complete recipe, cat treats, goat milk blend for cats, second protein flavor sample.</p>
+        <div class="copy-box" style="margin-top:8px;">"Even the pickiest cat has met their match. Intensely flavorful, carefully sourced. Start here — your cat will make it very clear they want more."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-green">GOAT MILK HERO</span>
+        <h3>The Goat Milk Bundle</h3>
+        <p><strong>Who:</strong> Pet parents looking for toppers, digestive comfort, and hydration boosts.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Two goat milk SKUs + treats + an educational card on what goat milk means for your pet.</p>
+        <div class="copy-box" style="margin-top:8px;">"Thoughtfully sourced goat milk. Gentle on sensitive systems. Intensely loved by pets. This is what makes Shepherd Boy Farms unlike anything else on the shelf."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-dark">PICKY EATER</span>
+        <h3>The Picky Eater Bundle</h3>
+        <p><strong>Who:</strong> Frustrated pet parents who've tried everything. One of the highest-converting categories in premium pet food.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Two different protein complete recipes + freeze-dried treat sampler.</p>
+        <div class="copy-box" style="margin-top:8px;">"Designed for the dog that sniffed everything and walked away. Freeze-dried. Real ingredients. Intensely flavorful. Even the most stubborn pets can't resist."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-blue">TREATS</span>
+        <h3>The Treat Lover Bundle</h3>
+        <p><strong>Who:</strong> Training households. Grandparents buying gifts. Buyers entering through treats before full meals.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> 3-4 different freeze-dried treat flavors. Highest margin, easiest entry point.</p>
+        <div class="copy-box" style="margin-top:8px;">"Real ingredients. No junk. Just the kind of treat that makes them do the happy dance. Every. Single. Time."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-sky">COMPLETE NUTRITION</span>
+        <h3>The Complete Nutrition Bundle</h3>
+        <p><strong>Who:</strong> Committed raw feeders. Health-focused buyers who want the full picture.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Two complete recipe proteins + goat milk blend + treats. A full month's starter for a medium dog.</p>
+        <div class="copy-box" style="margin-top:8px;">"Complete nutrition. No compromises. This is the full Shepherd Boy Farms experience in one order."</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-green">BEST SELLERS</span>
+        <h3>The Fan Favorites Bundle</h3>
+        <p><strong>Who:</strong> New customers who trust social proof. Anyone who says "just show me what's most popular."</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Top 3 best-selling SKUs. Label it clearly: "our most-loved products."</p>
+        <div class="copy-box" style="margin-top:8px;">"These are the products thousands of dogs and cats ask for by name. (They can't actually ask. But the empty bowls say everything.)"</div>
+      </div>
+      <div class="card">
+        <span class="tag tag-dark">TRIAL</span>
+        <h3>The Premium Trial Bundle</h3>
+        <p><strong>Who:</strong> Research-heavy buyers. Skeptical switchers. The lowest-risk entry point.</p>
+        <p style="margin-top:6px;"><strong>Includes:</strong> Smallest available complete recipe + smallest treat bag + goat milk sample. Priced to be the easiest yes.</p>
+        <div class="copy-box" style="margin-top:8px;">"Try before you commit. We think you'll stay. Start here."</div>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <h3>Custom Bundle Box — No New Packaging Required</h3>
+      <p><strong>The concept:</strong> A natural kraft gift box with a custom SBF anniversary belly wrap. Individual product packaging stays exactly as-is inside. The box is the upgrade.</p>
+      <ul class="nice" style="margin-top:8px;">
+        <li><strong>Kraft box</strong> sized to fit your products — sourced from Uline or Nashville Wraps</li>
+        <li><strong>Custom belly band:</strong> Navy background, "Shepherd Boy Farms | Farm Integrity Since 2016" in white condensed type, SBF crest centered</li>
+        <li><strong>Inside:</strong> Navy tissue paper, products nestled inside, insert card placed on top</li>
+        <li><strong>Ribbon:</strong> Deep navy or forest green grosgrain tied in a bow — or navy twine for a rustic feel</li>
+        <li><strong>Insert card (4x6"):</strong> Front: "Thank You. Ten Years of Farm Integrity." Back: The SBF story brief + QR code to a farm video or website</li>
+        <li><strong>Optional:</strong> Wax seal stamp with SBF crest. Ships beautifully. Photographs beautifully.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 4: BUYER CONVERSION
+       ============================================================ -->
+  <section class="section" id="s4">
+    <div class="section-header">
+      <div class="section-num num-navy">04</div>
+      <div>
+        <div class="section-title">Buyer Conversion Strategy</div>
+        <div class="section-desc">How to convert buyers from Stella and Chewy's, Primal, Open Farm, and Vital Essentials</div>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>Why Buyers Choose Freeze-Dried</h4>
+        <ul class="nice">
+          <li>Pet had a health or behavioral issue that led them to research</li>
+          <li>Kibble refusal, picky eating, or low appetite</li>
+          <li>Want raw without the bacteria risk or handling hassle</li>
+          <li>Ingredient label awareness and clean eating values</li>
+          <li>Vet suggestion to try a minimally processed diet</li>
+          <li>Convenience over raw frozen — shelf stable and easy</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Top Objections to Overcome</h4>
+        <ul class="nice">
+          <li><strong>"Too expensive"</strong> — Break it down to per-serving cost, not the bag price</li>
+          <li><strong>"I don't know how to transition"</strong> — Give a step-by-step guide, remove the fear</li>
+          <li><strong>"Never heard of this brand"</strong> — Ten years of farm integrity = more trust than a new brand with a big budget</li>
+          <li><strong>"Is it safe?"</strong> — No recall history. Farm integrity. Same standards since day one.</li>
+          <li><strong>"My pet is too picky"</strong> — Lead with palatability proof and the Picky Eater Bundle</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <h3>The Goat Milk Differentiator</h3>
+      <p>Goat milk is your unfair advantage in this market. Stella and Chewy's doesn't lead with it. Primal doesn't own it. Open Farm doesn't talk about it. This is yours, and this campaign should make it impossible to miss.</p>
+      <ul class="nice" style="margin-top:10px;">
+        <li><strong>Naturally gentle on sensitive systems</strong> — a gentler choice for pets who may not tolerate other dairy</li>
+        <li><strong>Palatability powerhouse</strong> — makes the transition from kibble far easier because pets love the taste</li>
+        <li><strong>Topper audience</strong> — positions the goat milk as a food enhancer, unlocking buyers who aren't ready to fully switch</li>
+        <li><strong>Farm integrity sourcing</strong> — no corporate brand can claim what you can about where this comes from</li>
+        <li>It is your hero ingredient. Lead every campaign touchpoint with it.</li>
+      </ul>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif; font-size:18px; color:var(--port-gore); text-transform:uppercase; letter-spacing:0.04em; margin:20px 0 12px;">SBF vs. The Big Brands</h3>
+    <table>
+      <thead>
+        <tr><th>What Big Brands Have</th><th>What They Don't Have</th><th>What SBF Has Instead</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Huge marketing budgets</td>
+          <td>A real, traceable origin story</td>
+          <td>Ten years of farm integrity. Not a brand launch. A decade of proof.</td>
+        </tr>
+        <tr>
+          <td>Mass retail distribution</td>
+          <td>Direct community relationships</td>
+          <td>Customers who know the brand and the story behind every product.</td>
+        </tr>
+        <tr>
+          <td>VC or corporate backing</td>
+          <td>Formula consistency over time</td>
+          <td>Ten years. No compromises. No acquisitions. No formula changes.</td>
+        </tr>
+        <tr>
+          <td>Stella had product recalls</td>
+          <td>A clean safety record</td>
+          <td>Same standards, same sourcing, same farm integrity since 2016.</td>
+        </tr>
+        <tr>
+          <td>Mass market appeal</td>
+          <td>Real goat milk integration</td>
+          <td>Goat milk as a hero ingredient. Nobody else does this the way SBF does.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ============================================================
+       SECTION 5: FULL FUNNEL
+       ============================================================ -->
+  <section class="section" id="s5">
+    <div class="section-header">
+      <div class="section-num num-blue">05</div>
+      <div>
+        <div class="section-title">Full Marketing Funnel</div>
+        <div class="section-desc">What to say to every audience, and what action to ask for</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Audience</th><th>Where They Are</th><th>Message</th><th>Ask For</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Cold Audience</strong></td>
+          <td>Never heard of SBF</td>
+          <td>"What if you knew every ingredient in your pet's food?" Lead with the goat milk or ingredient transparency angle.</td>
+          <td>Click to learn. Email opt-in with $10 off first order.</td>
+        </tr>
+        <tr>
+          <td><strong>Warm Audience</strong></td>
+          <td>Visited site but didn't buy</td>
+          <td>Social proof. Reviews. Before/after stories. "Other pet parents made the switch. Here's what happened."</td>
+          <td>Buy now. Picky Eater or Starter Bundle as the specific CTA.</td>
+        </tr>
+        <tr>
+          <td><strong>Email Subscribers</strong></td>
+          <td>Interested but not yet bought</td>
+          <td>Anniversary story. Exclusive early access. Make them feel like insiders before the public launch.</td>
+          <td>Buy before it opens publicly. Code FARMINTEGRITY25.</td>
+        </tr>
+        <tr>
+          <td><strong>Repeat Buyers</strong></td>
+          <td>Love SBF already</td>
+          <td>Celebrate alongside you. Thank them by name. Invite them to share their pet's story. UGC push.</td>
+          <td>Buy the Anniversary Bundle. Submit a photo. Share with a friend.</td>
+        </tr>
+        <tr>
+          <td><strong>Abandoned Cart</strong></td>
+          <td>Almost bought</td>
+          <td>"Still thinking about it? Here's what's waiting." Include a review. Urgency: anniversary sale ends July 13th.</td>
+          <td>Complete your order. Code FARMINTEGRITY25.</td>
+        </tr>
+        <tr>
+          <td><strong>Retailers</strong></td>
+          <td>Store buyers and staff</td>
+          <td>10 years = stable, trusted brand. Anniversary campaign = free marketing for their shelf.</td>
+          <td>Stock the anniversary bundle. Request a wholesale order. Hang the shelf talker.</td>
+        </tr>
+        <tr>
+          <td><strong>Amazon Shoppers</strong></td>
+          <td>Convenience-first buyers</td>
+          <td>Ingredient transparency. Farm integrity. Ten-year track record. Goat milk hero.</td>
+          <td>Add to cart. Subscribe and save for repeat orders.</td>
+        </tr>
+        <tr>
+          <td><strong>Social Followers</strong></td>
+          <td>Engaged but not buyers</td>
+          <td>Emotional content. Pet photos. Farm integrity story. Celebrate 10 years with them.</td>
+          <td>Save post. Click link in bio. Enter giveaway. Tag a friend.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- ============================================================
+       SECTION 6: EMAIL CAMPAIGN
+       ============================================================ -->
+  <section class="section" id="s6">
+    <div class="section-header">
+      <div class="section-num num-green">06</div>
+      <div>
+        <div class="section-title">Email Campaign — 9 Emails</div>
+        <div class="section-desc">June 27 teaser through July 13 anniversary finale, with full copy</div>
+      </div>
+    </div>
+
+    <!-- EMAIL 1 -->
+    <div class="email-card">
+      <div class="email-header">
+        <div class="email-num">1</div>
+        <div class="email-title">The Teaser</div>
+        <div class="email-date-tag">June 27</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">Something big is coming. (We've been working on it for 10 years.)</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">Our biggest celebration ever. Two milestone dates. One brand that never cut a corner.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Build curiosity. Maximize open rate. Set up the reveal.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">No buy button yet. "Stay tuned. July 1st is when it begins."</div></div>
+        <div class="copy-box">
+          Hi [First Name],<br><br>
+          Ten years ago, we started with one belief: your pet deserves real food. Real ingredients. Carefully sourced. Nothing to hide.<br><br>
+          This July, we're celebrating that belief with the biggest offer we've ever run. Two dates you'll want to remember: July 4th and July 13th. Two milestone moments. One brand that's spent a decade building something worth celebrating.<br><br>
+          We'll share everything on July 1st. Until then, thank you for being part of ten years of farm integrity.
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL 2 -->
+    <div class="email-card">
+      <div class="email-header">
+        <div class="email-num">2</div>
+        <div class="email-title">Campaign Launch — Subscriber Early Access</div>
+        <div class="email-date-tag">July 1</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">It's here. 25% off + something we've never done before.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">Early access starts now. The 10-year anniversary collection is live.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Campaign launch. Drive first-day sales. Create the subscriber insider feeling.</div></div>
+        <div class="email-row"><div class="email-lbl">Key Message</div><div class="email-val">25% off sitewide. Free treats at $65+. Free shipping at $55+. July 4th flash coming. July 13th finale coming. Shop now before it goes public.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Shop the Anniversary Collection" — Code: FARMINTEGRITY25</div></div>
+        <div class="copy-box">
+          It's here.<br><br>
+          Ten years of farm integrity. Celebrated the way we know best — with real food, meaningful offers, and a thank you that's actually worth something.<br><br>
+          From now through July 13th — our actual anniversary — we're giving you:<br>
+          ✓ 25% off sitewide<br>
+          ✓ Free freeze-dried treats with every order over $65<br>
+          ✓ Free shipping on everything over $55<br>
+          ✓ A July 4th flash deal you won't want to miss<br>
+          ✓ Our biggest offer ever on July 13th — our birthday<br><br>
+          You're getting early access before we open to the public. Use code FARMINTEGRITY25.<br><br>
+          [SHOP THE ANNIVERSARY COLLECTION]
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL 3 -->
+    <div class="email-card">
+      <div class="email-header dark-hdr">
+        <div class="email-num">3</div>
+        <div class="email-title">The Origin Story</div>
+        <div class="email-date-tag">July 3</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">Ten years ago, this is what we believed.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">The story behind Shepherd Boy Farms. And why none of it has changed.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Build deep emotional connection. Educate new subscribers. Reinforce trust before the July 4th spike.</div></div>
+        <div class="email-row"><div class="email-lbl">Key Message</div><div class="email-val">The farm story. The why behind SBF. Ten years of choosing farm integrity over shortcuts.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Read our story" then "Shop now." Reminder: tomorrow is the July 4th flash.</div></div>
+      </div>
+    </div>
+
+    <!-- EMAIL 4 -->
+    <div class="email-card">
+      <div class="email-header" style="background:var(--killarney);">
+        <div class="email-num">4</div>
+        <div class="email-title">July 4th Flash Sale — Independence Day</div>
+        <div class="email-date-tag">July 4 — Midnight Launch</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">Happy 4th. 30% off. Today only.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">Declare independence from bad pet food. Our biggest single-day offer. Ends tonight at midnight.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Maximum July 4th revenue spike. Create urgency mid-campaign.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Shop Today Only" — Code: JULY4SBF30</div></div>
+        <div class="copy-box green-copy">
+          Happy Independence Day.<br><br>
+          Today, we're making the biggest offer of the campaign: 30% off everything, for 24 hours only.<br><br>
+          It fits. Independence Day is about choosing what you believe in. For ten years, we've believed in farm integrity, real ingredients, and pet food that doesn't hide anything. Today, that belief is on sale.<br><br>
+          Use code JULY4SBF30 at checkout. Offer ends tonight at midnight.<br><br>
+          [DECLARE INDEPENDENCE — SHOP NOW]<br><br>
+          And remember: July 13th is our actual anniversary. Something even bigger is coming.
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL 5 -->
+    <div class="email-card">
+      <div class="email-header" style="background:var(--picton-blue);">
+        <div class="email-num">5</div>
+        <div class="email-title">The Goat Milk Feature</div>
+        <div class="email-date-tag">July 6</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">Why does every pet love this ingredient?</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">It starts with farm integrity. It ends with an empty bowl.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Convert warm subscribers mid-campaign. Feature the goat milk line. Educate on the SBF differentiator.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Try the Goat Milk Bundle" — Code: FARMINTEGRITY25 still active.</div></div>
+        <div class="copy-box sky-copy">
+          There's one ingredient that makes pets go from suspicious to obsessed in one bowl.<br><br>
+          Our thoughtfully sourced goat milk is naturally gentle on sensitive systems and intensely flavorful. For pets that have turned their nose up at everything else, this is usually where the story changes.<br><br>
+          It's also what nobody else in freeze-dried pet food is doing the way we are. After ten years, it's still our most unique offer. And right now it's 25% off.<br><br>
+          [SHOP THE GOAT MILK BUNDLE]
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL 6 -->
+    <div class="email-card">
+      <div class="email-header">
+        <div class="email-num">6</div>
+        <div class="email-title">Social Proof Email</div>
+        <div class="email-date-tag">July 8</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">"My dog won't eat anything else now." (Her words, not ours.)</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">Real customers. Real pets. Ten years of reviews that say the same thing.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Convert fence-sitters. Let customer reviews do the selling. Address the picky eater objection.</div></div>
+        <div class="email-row"><div class="email-lbl">Key Message</div><div class="email-val">Feature 3-4 strong customer reviews with real pet photos. Let real people sell for you.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Join thousands of happy pets" — Sale ends July 13th.</div></div>
+      </div>
+    </div>
+
+    <!-- EMAIL 7 -->
+    <div class="email-card">
+      <div class="email-header" style="background:var(--mine-shaft);">
+        <div class="email-num">7</div>
+        <div class="email-title">Final Week Reminder</div>
+        <div class="email-date-tag">July 10</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">3 days until our anniversary. The celebration ends July 13th.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">The anniversary sale closes on our actual birthday. Don't miss the finale.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Urgency reminder. Keep buyers warm. Preview the July 13th finale offer.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Shop before July 13th" — Tease that something extra is coming on the anniversary day.</div></div>
+      </div>
+    </div>
+
+    <!-- EMAIL 8 -->
+    <div class="email-card">
+      <div class="email-header" style="background:var(--bay-of-many);">
+        <div class="email-num">8</div>
+        <div class="email-title">Anniversary Day Finale — July 13th</div>
+        <div class="email-date-tag">July 13 — Morning Send</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">Today we turn 10. 30% off. Free shipping. Free gift. Today only.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">This is it. Our actual anniversary. The biggest offer of the entire campaign.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Maximum anniversary-day revenue. Create the feeling of a once-a-year, once-in-a-decade event.</div></div>
+        <div class="email-row"><div class="email-lbl">Key Message</div><div class="email-val">30% off + free shipping on all orders + free anniversary insert in every package shipped today.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Celebrate with Us — Shop Today Only" — Code: TENYEARS30</div></div>
+        <div class="copy-box">
+          Today, Shepherd Boy Farms turns ten.<br><br>
+          We didn't expect to still feel this grateful. But when we look at ten years of farm integrity, ten years of customers who chose real food, ten years of pets who never had to wonder what was in their bowl — we feel it.<br><br>
+          So today, we're doing something we've never done: 30% off everything. Free shipping on every order. And a free anniversary gift card inside every package we ship today.<br><br>
+          This is our birthday. You're the reason it happened.<br><br>
+          Use code TENYEARS30. Today only.<br><br>
+          [SHOP THE ANNIVERSARY FINALE]<br><br>
+          From everyone at Shepherd Boy Farms — thank you.
+        </div>
+      </div>
+    </div>
+
+    <!-- EMAIL 9 -->
+    <div class="email-card">
+      <div class="email-header green-hdr">
+        <div class="email-num">9</div>
+        <div class="email-title">Post-Campaign Thank You</div>
+        <div class="email-date-tag">July 16</div>
+      </div>
+      <div class="email-body">
+        <div class="email-row"><div class="email-lbl">Subject</div><div class="email-val">We're officially 10 years old. Here's what's next.</div></div>
+        <div class="email-row"><div class="email-lbl">Preview</div><div class="email-val">The campaign is over. The farm integrity isn't. Thank you for celebrating with us.</div></div>
+        <div class="email-row"><div class="email-lbl">Goal</div><div class="email-val">Retain buyers. Build community. Set up the next product or campaign. Collect reviews and UGC.</div></div>
+        <div class="email-row"><div class="email-lbl">CTA</div><div class="email-val">"Leave us a review" + "Follow us on Instagram" + preview of what's coming next.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 7: SOCIAL MEDIA
+       ============================================================ -->
+  <section class="section" id="s7">
+    <div class="section-header">
+      <div class="section-num num-sky">07</div>
+      <div>
+        <div class="section-title">Social Media Campaign</div>
+        <div class="section-desc">20 posts, 10 reels, 10 TikToks, 5 carousels, 5 story sequences</div>
+      </div>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif;font-size:16px;color:var(--port-gore);text-transform:uppercase;letter-spacing:0.06em;margin:0 0 10px;">20 Post Ideas</h3>
+    <div class="card">
+      <ol class="nice">
+        <li><strong>The Throwback:</strong> "We started in 2016 with one product and a belief. Ten years later, the belief is still the same." Side-by-side of early vs. today — product or logo.</li>
+        <li><strong>The Goat Intro:</strong> Photo of real goats in a field. "This is where farm integrity begins. Real sourcing. Real nutrition. Really happy pets."</li>
+        <li><strong>The Empty Bowl:</strong> Flat lay of a spotlessly clean bowl. "The only review that matters." Just that.</li>
+        <li><strong>Ingredient Shot:</strong> Macro of freeze-dried product pieces. "Can you name every ingredient in your pet's food? We can. Because there are only four of them."</li>
+        <li><strong>Side-by-Side Labels:</strong> Generic kibble ingredient list vs. SBF ingredient list. "Read both. Then decide." No brand bashing. Just facts.</li>
+        <li><strong>Anniversary Countdown:</strong> "10 days until our 10-year anniversary. Here's #1 of 10 things that never changed about SBF." Daily mini-series leading to July 13th.</li>
+        <li><strong>Golden Hour Farm:</strong> Cinematic farm photo at golden hour. Minimal text. "Ten years of farm integrity. This is what it looks like."</li>
+        <li><strong>Customer Feature:</strong> Repost a customer pet photo. "This is why ten years was worth it. Every bowl. Every pet. Every day."</li>
+        <li><strong>The Process Shot:</strong> Behind the scenes of freeze-drying. "This is how we lock in everything your pet deserves."</li>
+        <li><strong>July 4th Morning:</strong> Dog in an open field, small tasteful flag in background. Clean composition. "Independence means knowing exactly what goes in the bowl."</li>
+        <li><strong>Trust Statement:</strong> "Ten years. Zero shortcuts. Zero compromises. Just real food." Clean typography on deep navy.</li>
+        <li><strong>Texture Close-Up:</strong> High-res of freeze-dried product in a hand. "This is what real looks like up close."</li>
+        <li><strong>Transition Story:</strong> Customer before/after with picky dog. "He said no to everything. Until this."</li>
+        <li><strong>Science Made Simple:</strong> "Freeze-drying preserves up to 98% of nutrients. Cooking removes most of them. Here's why that matters for your pet." Infographic-style.</li>
+        <li><strong>Bundle Reveal:</strong> Anniversary bundle box, tissue paper, kraft wrap, insert card. Styled flat lay. Cinematic light.</li>
+        <li><strong>The Gratitude Post:</strong> "To every pet parent who trusted us with their family member for ten years — thank you." No product. Just emotion.</li>
+        <li><strong>The Integrity Statement:</strong> "We've never changed the formula. We've never cut the sourcing. We've never compromised the standard. Ten years of farm integrity." Typography only.</li>
+        <li><strong>Founder Moment:</strong> Candid photo from the farm or team. Authentic. "Here's what we looked like on year one. Here's what we believe today." Real beats polished every time.</li>
+        <li><strong>July 13th Sale Graphic:</strong> Clean. Navy and white. The anniversary day offer laid out clearly. No clutter. Bold and confident.</li>
+        <li><strong>Look Ahead:</strong> "Ten years in. We're just getting started. Here's a hint at what's coming next." Teases loyalty from existing customers.</li>
+      </ol>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif;font-size:16px;color:var(--port-gore);text-transform:uppercase;letter-spacing:0.06em;margin:16px 0 10px;">10 Reel Ideas</h3>
+    <div class="card">
+      <ol class="nice">
+        <li><strong>10-Year Montage:</strong> Fast-cut farm footage + product shots + customer pet clips. Music: warm acoustic. Text: "Ten years. One promise."</li>
+        <li><strong>Ingredient Reveal:</strong> Open a bag in slow motion. Ingredients fall. Voice-over: "Beef. Sweet potato. That's it."</li>
+        <li><strong>Picky Eater Wins:</strong> Dog who refused everything eating SBF enthusiastically. Caption: "He said no to everything. Until now."</li>
+        <li><strong>Label Comparison:</strong> Compare ingredient lists. No brand-bashing — let the labels speak.</li>
+        <li><strong>Goat Milk Feature:</strong> Farm footage + product + pet eating. "Farm integrity. In every drop."</li>
+        <li><strong>July 4th Scene:</strong> Summer setting, dogs being treated to SBF while family gathers. "The whole family celebrates."</li>
+        <li><strong>How Freeze-Drying Works:</strong> 30-second explainer. "This process is why your pet gets more. Every time."</li>
+        <li><strong>10 Things in 10 Seconds:</strong> Fast-cut: 10 reasons SBF is different. Text on screen. Hook: "Ten years. Here's what we learned."</li>
+        <li><strong>The Transition Guide:</strong> "How to switch your dog from kibble to freeze-dried in 7 days." Educational and trust-building.</li>
+        <li><strong>Thank You Reel:</strong> Compilation of customer pet photos submitted for the anniversary. "These faces keep us going."</li>
+      </ol>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif;font-size:16px;color:var(--port-gore);text-transform:uppercase;letter-spacing:0.06em;margin:16px 0 10px;">10 TikTok Hook Ideas</h3>
+    <div class="card">
+      <ol class="nice">
+        <li>"POV: You finally check what's actually in your dog's kibble" [Label comparison]</li>
+        <li>"I've made pet food for 10 years and this one ingredient changes everything" [Goat milk reveal]</li>
+        <li>"My dog rejected 12 different foods. Then I tried this." [Picky eater]</li>
+        <li>"What does a 10-year-old freeze-dried pet food brand actually look like?" [Farm tour]</li>
+        <li>"Why I'll never go back to regular pet food" [Customer transition story]</li>
+        <li>"The pet food ingredient nobody is talking about that pets go insane for" [Goat milk demo]</li>
+        <li>"Watch this dog realize it's July 4th and it's treat time" [Holiday + product moment]</li>
+        <li>"Rate your pet food 1-10 based on how many ingredients you actually recognize" [Education challenge]</li>
+        <li>"This is what freeze-dried pet food actually looks like vs. what you probably think" [Myth busting]</li>
+        <li>"10 things a decade of farm integrity taught us about feeding your pet" [Founder-style confessional]</li>
+      </ol>
+    </div>
+
+    <div class="card-grid" style="margin-top:4px;">
+      <div class="card">
+        <h4>5 Carousel Ideas</h4>
+        <ol class="nice">
+          <li>"Ten Years in Ten Slides" — One milestone per year. Swipe to see the journey.</li>
+          <li>"What's Really in Your Pet's Food?" — Kibble vs. SBF, ingredient by ingredient.</li>
+          <li>"Why Goat Milk?" — 6-slide education series. Ends with a product CTA.</li>
+          <li>"How to Switch from Kibble in 7 Days" — Transition guide. Solves the #1 objection.</li>
+          <li>"The Anniversary Bundle Reveal" — Teaser, unboxing, individual products, offer and code.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>5 Story Sequences</h4>
+        <ol class="nice">
+          <li>"Guess the Ingredient" — Poll. One ingredient shown. Yes/No. Reveal. Engaging and educational.</li>
+          <li>"Our 10-Year Moments" — Behind-the-scenes throwback. 5 frames. One per two years.</li>
+          <li>"Flash Sale Countdown" — 4 frames building to July 4th midnight. Timer sticker. Link in bio.</li>
+          <li>"Meet the Farm" — Short video clips. Goats, land, products. Text overlay only.</li>
+          <li>"Your Pet's July 4th" — Interactive: poll + emoji reactions + product pivot.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Giveaway Idea</h4>
+        <p><strong>"The 10-Year Giveaway"</strong> — Win a free Anniversary Bundle. Enter by: following, liking, and tagging a pet parent who should know about SBF. 10 winners, one for each year. Announced on July 13th. Massive reach driver.</p>
+      </div>
+      <div class="card">
+        <h4>UGC Campaign</h4>
+        <p><strong>"Show Us Your Bowl"</strong> — Customers share a photo of their pet with an empty SBF bowl. Hashtag: #ShepherdBoyFarms10. Repost the best ones. Compile into a "thank you" video for the anniversary day post.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 8: VISUAL DIRECTION
+       ============================================================ -->
+  <section class="section" id="s8">
+    <div class="section-header">
+      <div class="section-num num-navy">08</div>
+      <div>
+        <div class="section-title">Visual Direction</div>
+        <div class="section-desc">Colors, typography, photography, graphic style — using your approved palette only</div>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <h3>Campaign Visual Identity</h3>
+      <p><strong>Overall feel:</strong> Cinematic Americana. A premium heritage brand at its 10-year peak. Warm, grounded, confident. Not flashy. Not corporate. Definitely not red-white-blue clip art. Think: a premium agricultural lifestyle brand crossed with an editorial food magazine. Clean layouts. Deep navy as the dominant tone. White as the breathing room. Sky blue as the modern accent.</p>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>Approved Campaign Color Usage</h4>
+        <div style="display:flex;flex-wrap:wrap;gap:8px;margin:10px 0;">
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#1D1A4D;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Port Gore<br><strong>#1D1A4D</strong><br>Primary BG</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#2D3C88;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Bay of Many<br><strong>#2D3C88</strong><br>Headers/CTA</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#52A6DA;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Picton Blue<br><strong>#52A6DA</strong><br>Accents</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#2C673D;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Killarney<br><strong>#2C673D</strong><br>Nature/Farm</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#F9F9F9;border:1px solid #ddd;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Alabaster<br><strong>#F9F9F9</strong><br>Backgrounds</div>
+          </div>
+          <div style="text-align:center;">
+            <div style="width:52px;height:52px;border-radius:6px;background:#2D2D2B;"></div>
+            <div style="font-size:10px;color:#666;margin-top:4px;">Mine Shaft<br><strong>#2D2D2B</strong><br>Body Text</div>
+          </div>
+        </div>
+        <p style="font-size:12px;color:#666;margin-top:4px;"><em>No other colors. This palette only. Port Gore navy and white carry 70% of the visual weight. Picton Blue is the spark. Killarney is the farm. Mine Shaft is the grounding text.</em></p>
+      </div>
+      <div class="card">
+        <h4>Typography Direction</h4>
+        <ul class="nice">
+          <li><strong>OpenSans Cond Bold</strong> — All campaign headlines, section titles, product names. All-caps with 0.05-0.1em letter spacing. The workhorse of the campaign.</li>
+          <li><strong>OpenSans Bold</strong> — Subheadlines, callouts, CTAs, button text.</li>
+          <li><strong>OpenSans Regular</strong> — Body copy, descriptions, captions. Clean and readable.</li>
+          <li><strong>Always Together</strong> — Campaign tagline "Proudly American. Ten Years Strong." and emotional headline moments only. Thank you moments. Anniversary card text. Use sparingly — its power comes from restraint.</li>
+          <li><strong>Victor</strong> — The "10" in backgrounds. Large anniversary numbers. Statistics. Date displays. Makes numbers into design elements.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h4>Photography Style Direction</h4>
+      <ul class="nice">
+        <li><strong>Lighting:</strong> Golden hour warmth. Soft window light. Dappled natural light in outdoor settings. Never flash, never studio-cold lighting.</li>
+        <li><strong>Product surfaces:</strong> Weathered wood. Natural stone. Linen fabric. Kraft paper. Navy fabric backgrounds. Never white infinity curves for campaign content.</li>
+        <li><strong>Pet photography:</strong> Real animals, not posed. Mid-action. Eating, running, looking up with that look. Before (bowl inspection) and after (fully satisfied, clean bowl).</li>
+        <li><strong>Farm content:</strong> Wide-angle pastoral shots. Rolling fields. Open sky. Natural structures. The feeling of space, simplicity, and integrity.</li>
+        <li><strong>Colors in frame:</strong> Deep blues, dark greens, natural wood tones, white animals, clear sky. Avoid anything neon or highly saturated.</li>
+        <li><strong>Edit style:</strong> Slightly film-grain. Rich shadows. Warm highlights. Not Instagram-filtered. Not TikTok-bright.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h4>Graphic Style Rules</h4>
+      <ul class="nice">
+        <li>Clean layouts with deliberate breathing room — never crowded</li>
+        <li>The SBF crest/badge as a recurring visual anchor on every piece</li>
+        <li>The number "10" as an oversized background element in Victor font (3-5% opacity overlay)</li>
+        <li>Thin horizontal rules above and below key headlines for a heritage stamp feel</li>
+        <li>Stars in campaign graphics: small, geometric, restrained — not cartoon or firework-burst</li>
+        <li>The Picton Blue (#52A6DA) used as the "modern spark" within an otherwise deep-tone palette</li>
+        <li>No red-white-blue pattern overuse — the patriotic palette shows in blue and white, with green as the farm color</li>
+      </ul>
+    </div>
+
+    <div class="highlight-box">
+      <h3>Moodboard Description</h3>
+      <p>A premium heritage agricultural brand at its 10-year milestone. A wooden table in deep shadow, a single product bag lit by window light against a deep navy background. The number "10" faintly printed behind it in Victor font. A dog's silhouette in a golden field. The SBF crest embossed on a dark surface. Always Together script for emotional moments. OpenSans Cond for everything bold and confident. No fireworks. No bunting. No cartoon anything. Just ten years of something real.</p>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 9: MOCKUP CONCEPTS
+       ============================================================ -->
+  <section class="section" id="s9">
+    <div class="section-header">
+      <div class="section-num num-blue">09</div>
+      <div>
+        <div class="section-title">Mockup Concepts</div>
+        <div class="section-desc">Visual specs for 10 key campaign assets</div>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <div class="mockup-card">
+        <div class="mockup-prev mp-navy">
+          <div>
+            <div style="font-family:'OpenSansCond',sans-serif;font-size:9px;letter-spacing:0.25em;color:var(--picton-blue);text-transform:uppercase;margin-bottom:6px;">Shepherd Boy Farms | 10 Years</div>
+            <h3>Ten Years.<br>All American.</h3>
+            <p>Farm Integrity Since 2016</p>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Homepage Hero Banner</div>
+          <div class="spec-row"><span class="spec-lbl">Headline</span> "Ten Years. All American." with tagline "Proudly American. Ten Years Strong." below</div>
+          <div class="spec-row"><span class="spec-lbl">Layout</span> Full-width 2-col: left = cinematic farm/field photo with the anniversary bundle box in foreground; right = Port Gore navy panel with centered white text</div>
+          <div class="spec-row"><span class="spec-lbl">Typography</span> OpenSans Cond Bold for headline, Always Together for the eyebrow line</div>
+          <div class="spec-row"><span class="spec-lbl">CTA Button</span> "Shop the Anniversary Collection" in Picton Blue, white text</div>
+        </div>
+      </div>
+
+      <div class="mockup-card">
+        <div class="mockup-prev mp-blue">
+          <div>
+            <div style="font-family:'OpenSansCond',sans-serif;font-size:9px;letter-spacing:0.2em;color:rgba(255,255,255,0.6);text-transform:uppercase;margin-bottom:6px;">10-Year Anniversary</div>
+            <h3>Farm Integrity.<br>For Ten Years.</h3>
+            <p>25% Off — Ends July 13th</p>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Email Campaign Header</div>
+          <div class="spec-row"><span class="spec-lbl">Size</span> 600px wide × 280px tall</div>
+          <div class="spec-row"><span class="spec-lbl">Background</span> Bay of Many blue with a dark farm photo overlay at 30% opacity</div>
+          <div class="spec-row"><span class="spec-lbl">Typography</span> OpenSans Cond Bold headline in white; OpenSans Regular for offer line in Picton Blue</div>
+          <div class="spec-row"><span class="spec-lbl">Logo</span> SBF crest reversed in white, top center</div>
+        </div>
+      </div>
+
+      <div class="mockup-card">
+        <div class="mockup-prev mp-light">
+          <div>
+            <h3 class="dark-text" style="font-size:20px;">Real Ingredients.<br>Real Results.</h3>
+            <p class="dark-p">Ten Years of Farm Integrity</p>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Instagram Post (1:1 Square)</div>
+          <div class="spec-row"><span class="spec-lbl">Layout</span> Close-up of freeze-dried product on weathered wood, warm window light from left</div>
+          <div class="spec-row"><span class="spec-lbl">Text overlay</span> Minimal. One line in OpenSans Cond Bold. SBF crest bottom right, small.</div>
+          <div class="spec-row"><span class="spec-lbl">Palette</span> Deep wood tones, Alabaster surface, Mine Shaft text</div>
+        </div>
+      </div>
+
+      <div class="mockup-card">
+        <div class="mockup-prev mp-green">
+          <div>
+            <div style="font-family:'OpenSansCond',sans-serif;font-size:9px;letter-spacing:0.2em;color:rgba(255,255,255,0.6);text-transform:uppercase;margin-bottom:6px;">Limited Edition</div>
+            <h3>Anniversary Bundle<br>Swipe to See Inside</h3>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Instagram Carousel Slide 1</div>
+          <div class="spec-row"><span class="spec-lbl">Slide 1</span> Teaser: "Swipe to see what's inside."</div>
+          <div class="spec-row"><span class="spec-lbl">Slides 2-5</span> Each product individually, styled flat lay on dark surface</div>
+          <div class="spec-row"><span class="spec-lbl">Slide 6</span> Full bundle + offer code + "Available July 1-13 only"</div>
+        </div>
+      </div>
+
+      <div class="mockup-card">
+        <div class="mockup-prev mp-navy">
+          <div style="text-align:center;">
+            <div style="width:110px;height:72px;background:rgba(255,255,255,0.08);border:1px solid rgba(82,166,218,0.3);border-radius:6px;display:flex;align-items:center;justify-content:center;font-family:'OpenSansCond',sans-serif;font-size:10px;color:var(--picton-blue);letter-spacing:0.1em;text-transform:uppercase;">Kraft Box</div>
+            <p style="font-size:10px;color:rgba(255,255,255,0.4);margin-top:8px;">Navy belly band + ribbon + insert card</p>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Anniversary Bundle Box</div>
+          <div class="spec-row"><span class="spec-lbl">Box</span> Natural kraft gift box, sized to products, from Uline or Nashville Wraps</div>
+          <div class="spec-row"><span class="spec-lbl">Belly Band</span> Port Gore navy background, SBF crest centered, "Farm Integrity Since 2016" in Picton Blue</div>
+          <div class="spec-row"><span class="spec-lbl">Inside</span> Navy tissue paper + products + anniversary insert card on top</div>
+          <div class="spec-row"><span class="spec-lbl">Ribbon</span> Navy or Killarney green grosgrain, or natural kraft twine</div>
+        </div>
+      </div>
+
+      <div class="mockup-card">
+        <div class="mockup-prev mp-sky">
+          <div>
+            <div style="font-family:'OpenSansCond',sans-serif;font-size:9px;letter-spacing:0.2em;color:rgba(255,255,255,0.7);text-transform:uppercase;margin-bottom:6px;">Retailer</div>
+            <h3>10 Years of<br>Farm Integrity</h3>
+            <p>Ask about our anniversary bundles</p>
+          </div>
+        </div>
+        <div class="mockup-info">
+          <div class="mockup-title">Shelf Talker / Retailer Flyer</div>
+          <div class="spec-row"><span class="spec-lbl">Size</span> 4×6" flyer or 2×3" shelf talker</div>
+          <div class="spec-row"><span class="spec-lbl">Headline</span> "10 Years of Farm Integrity"</div>
+          <div class="spec-row"><span class="spec-lbl">Background</span> Picton Blue or Port Gore navy</div>
+          <div class="spec-row"><span class="spec-lbl">Bottom</span> shepherdboyfarms.com + SBF crest</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 10: PAID ADS
+       ============================================================ -->
+  <section class="section" id="s10">
+    <div class="section-header">
+      <div class="section-num num-green">10</div>
+      <div>
+        <div class="section-title">Paid Ads Strategy</div>
+        <div class="section-desc">Meta, TikTok, Google, and Amazon with targeting, creative angles, and budget guidance</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Platform</th><th>Budget %</th><th>Objective</th><th>Best For</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><strong>Meta (Facebook/Instagram)</strong></td><td>45%</td><td>Conversions + Catalog Sales</td><td>Retargeting, warm audiences, July 4th + anniversary flash moments</td></tr>
+        <tr><td><strong>Google Search</strong></td><td>25%</td><td>Intent capture</td><td>Brand switchers searching for alternatives</td></tr>
+        <tr><td><strong>TikTok</strong></td><td>15%</td><td>Awareness + Creator Content</td><td>Cold audiences, younger pet parents, viral reach</td></tr>
+        <tr><td><strong>Amazon</strong></td><td>15%</td><td>Sponsored Products + Brand Store</td><td>Convenience buyers, conquest of competitor listings</td></tr>
+      </tbody>
+    </table>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>Meta Targeting</h4>
+        <ul class="nice">
+          <li>Dog owners + cat owners (behavioral)</li>
+          <li>Interests: natural pet food, raw diet, holistic pet care, organic food</li>
+          <li>Household income: $75,000+</li>
+          <li>1-2% Lookalike of your existing customer list</li>
+          <li>Retargeting: site visitors 7/14/30 days, video viewers, cart abandoners</li>
+          <li>Competitor followers: Stella and Chewy's, Primal, Open Farm pages</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Meta Ad Angles</h4>
+        <ul class="nice">
+          <li>"Ten years of farm integrity. Your pet deserves that standard."</li>
+          <li>"What's in your dog's food? Ours has 4 ingredients. Here they are." (Direct response)</li>
+          <li>"The picky eater bundle. For pets who say no to everything else."</li>
+          <li>Video: dog eating enthusiastically, freeze frame on empty bowl</li>
+          <li>Carousel: 10 years, 10 reasons. One milestone per card.</li>
+          <li>"July 13th is our actual birthday. 30% off. Today only." Anniversary day push ad.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Google Search Keywords</h4>
+        <ul class="nice">
+          <li>"freeze dried dog food" / "freeze dried cat food"</li>
+          <li>"goat milk for dogs" / "goat milk pet food"</li>
+          <li>"raw pet food alternative"</li>
+          <li>"Stella Chewy's alternative" / "Primal dog food alternative"</li>
+          <li>"best freeze dried dog food 2026"</li>
+          <li>"picky dog food" / "picky cat food"</li>
+          <li>"premium pet food online"</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Amazon Strategy</h4>
+        <ul class="nice">
+          <li>Sponsored Products targeting competitor ASINs</li>
+          <li>Sponsored Brand: "Ten Years of Farm Integrity. Shop SBF."</li>
+          <li>A+ Content: Anniversary story + farm photo in listing header</li>
+          <li>Subscribe and Save: push hard for goat milk (recurring use)</li>
+          <li>Virtual bundle on Amazon for the campaign window</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 11: WEBSITE STRATEGY
+       ============================================================ -->
+  <section class="section" id="s11">
+    <div class="section-header">
+      <div class="section-num num-sky">11</div>
+      <div>
+        <div class="section-title">Website Strategy</div>
+        <div class="section-desc">What to update in Shopify for the 2-week campaign</div>
+      </div>
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>Announcement Bar</h4>
+        <div class="copy-box">Rotating bar — Line 1: "Celebrating 10 Years! 25% off sitewide with code FARMINTEGRITY25." Line 2: "Free freeze-dried treats with every order over $65." Line 3: "July 13th is our birthday — our biggest offer comes then. Watch for it."</div>
+      </div>
+      <div class="card">
+        <h4>Homepage Hero</h4>
+        <p>Replace with the campaign hero. Full-width. Farm photography + Port Gore navy panel. Headline: "Ten Years. All American." Tagline below: "Proudly American. Ten Years Strong." CTA: "Shop the Anniversary Collection." Add a countdown timer below the hero counting down to July 13th.</p>
+      </div>
+      <div class="card">
+        <h4>Bundle Collection Page</h4>
+        <p>Create "The Anniversary Collection" in Shopify. Feature the 10-Year Bundle first. Show savings in dollars on each bundle tile. Include a short intro paragraph. Clean, uncluttered grid layout.</p>
+      </div>
+      <div class="card">
+        <h4>Pop-Up</h4>
+        <p><strong>Trigger:</strong> 10 seconds after page load or exit intent.<br><strong>Copy:</strong> "Join the celebration. Get $10 off your first order and early access to the 10-year anniversary sale."<br><strong>CTA:</strong> "Claim My $10 Off"</p>
+      </div>
+      <div class="card">
+        <h4>Cart Upsells</h4>
+        <p>Cart drawer: "You're $X away from free shipping and a free treat bag." Upsell suggestion: "Customers who bought this also added the goat milk blend. Add it for just $X?"</p>
+      </div>
+      <div class="card">
+        <h4>Farm Integrity Story Section</h4>
+        <p>Add a full-width homepage section below the hero: "Ten Years. All American. The same standard. The same sourcing. Nothing to hide." One paragraph, one founding photo, one "Read Our Story" button.</p>
+      </div>
+      <div class="card">
+        <h4>Product Page Badges</h4>
+        <p>Add anniversary badge to product images: "Part of the 10-Year Anniversary Sale — Code: FARMINTEGRITY25" and cross-sell: "Goes great with the goat milk blend."</p>
+      </div>
+      <div class="card">
+        <h4>Trust Badges</h4>
+        <p>Below-fold on all product pages: "10 Years in Business" | "Simple Ingredients" | "No Artificial Preservatives" | "Farm Integrity Since 2016" | "Thoughtfully Sourced Goat Milk" — Icon + text format. Small, clean, reassuring.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 12: RETAILER STRATEGY
+       ============================================================ -->
+  <section class="section" id="s12">
+    <div class="section-header">
+      <div class="section-num num-navy">12</div>
+      <div>
+        <div class="section-title">Retailer Strategy</div>
+        <div class="section-desc">How to bring your retail partners into the anniversary campaign</div>
+      </div>
+    </div>
+
+    <div class="copy-box">
+      <strong>Retailer Email — Paste Ready</strong>
+      Subject: Shepherd Boy Farms turns 10 this July. Here's how to celebrate with us.<br><br>
+      Hi [Store Name],<br><br>
+      We're turning ten years old on July 13th. And we're making sure your customers know it.<br><br>
+      From July 1st through July 13th, we're running our biggest anniversary campaign ever — which means Shepherd Boy Farms is going to be top of mind for premium pet food buyers in your area. Here's what we're offering retail partners for the campaign period:<br><br>
+      ✓ [X]% wholesale discount on anniversary orders placed before June 28th<br>
+      ✓ A free shelf talker kit with any qualifying order<br>
+      ✓ Social post graphics you can share to drive foot traffic your way<br>
+      ✓ A free sample bundle for your staff<br><br>
+      On shelf: look for our new "Farm Integrity Since 2016" belly band on anniversary bundles. Same great product. An added story your customers will love.<br><br>
+      Ready to celebrate? Reply here or reach us at [email].<br><br>
+      Ten years in. Thank you for being part of it.<br>
+      The Shepherd Boy Farms Team
+    </div>
+
+    <div class="card-grid">
+      <div class="card">
+        <h4>Shelf Talker Copy</h4>
+        <div class="copy-box green-copy">"10 Years of Farm Integrity. Real ingredients, carefully sourced, no shortcuts — since 2016. The only freeze-dried brand built on a decade of doing things right." [SBF Crest] shepherdboyfarms.com</div>
+      </div>
+      <div class="card">
+        <h4>Retailer Social Post</h4>
+        <div class="copy-box sky-copy">"We're proud to carry Shepherd Boy Farms, and they're celebrating their 10-year anniversary all of July! Stop in and try their freeze-dried pet food — including their incredible goat milk blends. Ten years of farm integrity, right on our shelves. @ShepherdBoyFarms #ShepherdBoyFarms10"</div>
+      </div>
+      <div class="card">
+        <h4>How to Position to Stores</h4>
+        <ul class="nice">
+          <li>Ten years = proven stability. Not a trend brand. Safe shelf investment.</li>
+          <li>Goat milk = category-exclusive. No one else in their section offers this.</li>
+          <li>Anniversary campaign = SBF is driving DTC traffic that converts in-store</li>
+          <li>Premium tier = higher margin than mass-market kibble brands</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Wholesale Anniversary Promo</h4>
+        <ul class="nice">
+          <li>Orders before June 28th: extra 10% off wholesale pricing</li>
+          <li>Free display stand or shelf card kit with orders of 24+ units</li>
+          <li>New retailer special: 50% off first wholesale order (promoted during campaign)</li>
+          <li>Free staff sample bundle with any qualifying anniversary order</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 13: COMPLIANCE MESSAGING
+       ============================================================ -->
+  <section class="section" id="s13">
+    <div class="section-header">
+      <div class="section-num num-blue">13</div>
+      <div>
+        <div class="section-title">Compliance-Safe Messaging</div>
+        <div class="section-desc">What to say, what never to say, and better wording for every topic</div>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>Topic</th><th>Never Say (Unsafe)</th><th>Always Say Instead (Safe)</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Digestion</strong></td>
+          <td>"Improves digestion" / "Treats digestive issues" / "Cures gut problems"</td>
+          <td>"Gentle on sensitive systems" / "Easy to digest for many pets" / "Carefully selected for digestive comfort"</td>
+        </tr>
+        <tr>
+          <td><strong>Picky Eaters</strong></td>
+          <td>"Cures picky eating" / "Medically recommended for picky eaters"</td>
+          <td>"Even picky pets love it" / "Intensely flavorful from real ingredients" / "Pets can't resist the taste of real food"</td>
+        </tr>
+        <tr>
+          <td><strong>Nutrition</strong></td>
+          <td>"Provides superior nutrition" / "Scientifically proven" (comparative claims)</td>
+          <td>"Simple, real ingredients" / "Minimally processed to preserve nutritional value" / "Carefully selected ingredients"</td>
+        </tr>
+        <tr>
+          <td><strong>Goat Milk</strong></td>
+          <td>"Heals the gut" / "Proven to fix digestion" / "Treats lactose intolerance"</td>
+          <td>"Thoughtfully sourced goat milk" / "Naturally gentle on sensitive systems" / "A gentle, palatable addition to any bowl"</td>
+        </tr>
+        <tr>
+          <td><strong>Freeze-Dried</strong></td>
+          <td>"Healthier than raw" / "Scientifically superior"</td>
+          <td>"Minimally processed" / "Nutrients preserved through careful freeze-drying" / "Real food, convenient format"</td>
+        </tr>
+        <tr>
+          <td><strong>Raw Feeding</strong></td>
+          <td>"Raw diet cures allergies"</td>
+          <td>"The convenience of raw, without the handling" / "Species-appropriate nutrition made simple"</td>
+        </tr>
+        <tr>
+          <td><strong>Immune Support</strong></td>
+          <td>"Boosts immune system" / "Prevents illness" / "Fights disease"</td>
+          <td>"Real ingredients that support your pet's overall wellbeing" / "Thoughtfully formulated for the whole pet"</td>
+        </tr>
+        <tr>
+          <td><strong>Skin and Coat</strong></td>
+          <td>"Treats skin conditions" / "Cures hot spots" / "Eliminates shedding"</td>
+          <td>"Pets on a clean, real-food diet often show a beautiful coat" / "Ingredients selected to support whole-body wellness"</td>
+        </tr>
+        <tr>
+          <td><strong>Allergy-Sensitive</strong></td>
+          <td>"Hypoallergenic" / "Allergy-free" / "Treats food allergies"</td>
+          <td>"Limited ingredient recipe" / "Simple, recognizable ingredients" / "Free from artificial additives and fillers"</td>
+        </tr>
+        <tr>
+          <td><strong>Sourcing</strong></td>
+          <td>"Farm to bowl" / "From our farm" / "Direct from the farm"</td>
+          <td>"Farm integrity" / "Thoughtfully sourced" / "Carefully selected ingredients" / "Simple ingredients, thoughtfully sourced"</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="safe-box">
+      <strong>Always-Safe Phrases — Use Freely Throughout Campaign:</strong>
+      "Simple ingredients, thoughtfully sourced" | "Farm integrity" | "A decade of farm integrity" | "Real food, real ingredients" | "Carefully selected ingredients" | "Minimally processed" | "No artificial preservatives" | "Thoughtfully sourced goat milk" | "Nothing to hide" | "What you see is what they eat" | "Zero shortcuts"
+    </div>
+    <div class="warn-box">
+      <strong>Never Use — Ever:</strong> "Human-grade" | "Farm to bowl" | "From our farm" | "Cures" | "Treats" (as a medical verb) | "Prevents" | "Heals" | "Proven to" (when referencing health outcomes) | "Vet-recommended" (unless you have documented endorsements) | "Superior nutrition" as a comparative claim
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 14: DELIVERABLES CHECKLIST
+       ============================================================ -->
+  <section class="section" id="s14">
+    <div class="section-header">
+      <div class="section-num num-green">14</div>
+      <div>
+        <div class="section-title">Deliverables Checklist</div>
+        <div class="section-desc">Everything you need to create, by category</div>
+      </div>
+    </div>
+
+    <div class="checklist-grid">
+      <div class="checklist-group">
+        <h4>Website</h4>
+        <div class="check-item"><div class="check-box"></div>Homepage hero banner</div>
+        <div class="check-item"><div class="check-box"></div>Announcement bar (rotating)</div>
+        <div class="check-item"><div class="check-box"></div>Campaign landing page</div>
+        <div class="check-item"><div class="check-box"></div>Anniversary bundle collection</div>
+        <div class="check-item"><div class="check-box"></div>Pop-up (email capture)</div>
+        <div class="check-item"><div class="check-box"></div>Countdown timer</div>
+        <div class="check-item"><div class="check-box"></div>Cart upsell setup</div>
+        <div class="check-item"><div class="check-box"></div>Trust badges (design)</div>
+        <div class="check-item"><div class="check-box"></div>Farm integrity story section</div>
+        <div class="check-item"><div class="check-box"></div>FAQ updates</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Email</h4>
+        <div class="check-item"><div class="check-box"></div>Email header graphic</div>
+        <div class="check-item"><div class="check-box"></div>All 9 emails written</div>
+        <div class="check-item"><div class="check-box"></div>Emails scheduled in platform</div>
+        <div class="check-item"><div class="check-box"></div>Promo codes set up in Shopify</div>
+        <div class="check-item"><div class="check-box"></div>Abandoned cart flow updated</div>
+        <div class="check-item"><div class="check-box"></div>Welcome email updated</div>
+        <div class="check-item"><div class="check-box"></div>Post-purchase email updated</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Social Media</h4>
+        <div class="check-item"><div class="check-box"></div>20 static post graphics</div>
+        <div class="check-item"><div class="check-box"></div>10 reel concepts + scripts</div>
+        <div class="check-item"><div class="check-box"></div>10 TikTok hook scripts</div>
+        <div class="check-item"><div class="check-box"></div>5 carousel slide sets</div>
+        <div class="check-item"><div class="check-box"></div>5 story sequences</div>
+        <div class="check-item"><div class="check-box"></div>Giveaway post + rules</div>
+        <div class="check-item"><div class="check-box"></div>Link-in-bio updated</div>
+        <div class="check-item"><div class="check-box"></div>Profile banners updated</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Paid Ads</h4>
+        <div class="check-item"><div class="check-box"></div>Meta static ads (3 variations)</div>
+        <div class="check-item"><div class="check-box"></div>Meta video ad (15 + 30 sec)</div>
+        <div class="check-item"><div class="check-box"></div>Google search ad copy</div>
+        <div class="check-item"><div class="check-box"></div>TikTok creative / spark ad</div>
+        <div class="check-item"><div class="check-box"></div>Amazon sponsored brand graphic</div>
+        <div class="check-item"><div class="check-box"></div>A+ content updated on listings</div>
+        <div class="check-item"><div class="check-box"></div>Retargeting audiences built</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Bundle Box + Print</h4>
+        <div class="check-item"><div class="check-box"></div>Belly band design (navy + crest)</div>
+        <div class="check-item"><div class="check-box"></div>Insert card front and back</div>
+        <div class="check-item"><div class="check-box"></div>Sticker pack design (2-4 stickers)</div>
+        <div class="check-item"><div class="check-box"></div>Kraft boxes ordered</div>
+        <div class="check-item"><div class="check-box"></div>Navy tissue paper ordered</div>
+        <div class="check-item"><div class="check-box"></div>Ribbon or twine ordered</div>
+        <div class="check-item"><div class="check-box"></div>Insert cards printed</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Retailer</h4>
+        <div class="check-item"><div class="check-box"></div>Retailer email sent</div>
+        <div class="check-item"><div class="check-box"></div>Shelf talker designed + printed</div>
+        <div class="check-item"><div class="check-box"></div>Retailer social graphics</div>
+        <div class="check-item"><div class="check-box"></div>Wholesale promo codes created</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Photography</h4>
+        <div class="check-item"><div class="check-box"></div>Hero product/farm shoot</div>
+        <div class="check-item"><div class="check-box"></div>Bundle box styled photo</div>
+        <div class="check-item"><div class="check-box"></div>Goat milk product shot</div>
+        <div class="check-item"><div class="check-box"></div>Pet lifestyle photos (eating SBF)</div>
+        <div class="check-item"><div class="check-box"></div>Ingredient flat lay</div>
+        <div class="check-item"><div class="check-box"></div>Founder or farm content</div>
+      </div>
+      <div class="checklist-group">
+        <h4>Video</h4>
+        <div class="check-item"><div class="check-box"></div>30-sec anniversary brand reel</div>
+        <div class="check-item"><div class="check-box"></div>15-sec product ad (Meta/TikTok)</div>
+        <div class="check-item"><div class="check-box"></div>Farm integrity story video</div>
+        <div class="check-item"><div class="check-box"></div>5 raw TikTok videos</div>
+        <div class="check-item"><div class="check-box"></div>YouTube short (farm story)</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 15: 2-WEEK TIMELINE
+       ============================================================ -->
+  <section class="section" id="s15">
+    <div class="section-header">
+      <div class="section-num num-sky">15</div>
+      <div>
+        <div class="section-title">2-Week Campaign Timeline</div>
+        <div class="section-desc">June 27 through July 13 — your actual 10-year anniversary</div>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-dark" style="font-size:9px;">NOW</div>
+      <div class="tl-content">
+        <h4>Immediately This Week</h4>
+        <p>Finalize your campaign concept. Create all 5 promo codes in Shopify. Order kraft boxes, navy tissue paper, and ribbon. Brief a photographer or plan your own product shoot. Write the announcement bar copy and pop-up copy and have them ready to activate.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-blue" style="font-size:8px;">JUNE 16</div>
+      <div class="tl-content">
+        <h4>Design Week — All Creative Assets</h4>
+        <p>Design the homepage hero, email header, and campaign landing page. Create the belly band file and send to print. Set up the bundle collection in Shopify. Design all 20 social posts in Canva. Create the 5 carousel sets.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-blue" style="font-size:8px;">JUNE 23</div>
+      <div class="tl-content">
+        <h4>Content + Infrastructure Week</h4>
+        <p>Film 2-3 TikToks and Reels. Load all 9 emails into your email platform. Schedule social content in a scheduler (Later, Buffer, or Planoly). Set up Meta retargeting audiences. Update Amazon listings. Send retailer emails.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-blue" style="font-size:8px;">JUNE 27</div>
+      <div class="tl-content">
+        <h4>Teaser Email Goes Out</h4>
+        <p>"Something big is coming. We've been working on it for 10 years." Simultaneous social teaser post. "Two dates this July you'll want to remember." No product reveal yet. Pure curiosity build.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-green" style="font-size:8px;">JULY 1</div>
+      <div class="tl-content">
+        <h4>Campaign LIVE — Subscriber Early Access</h4>
+        <p>Flip the homepage hero. Activate the announcement bar. Turn on the pop-up. Launch Meta ads. Send Email 2 (the full reveal). Post the first official campaign social content. Activate early access with FARMINTEGRITY25.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-green" style="font-size:8px;">JULY 1-3</div>
+      <div class="tl-content">
+        <h4>Campaign Main Run — Week 1</h4>
+        <p>Execute the email sequence. Post social content daily. Run paid ads. Monitor performance and adjust targeting. Engage with all comments. Start collecting UGC — repost every customer who shares. Build momentum toward July 4th.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-sky" style="font-size:8px;">JULY 4</div>
+      <div class="tl-content">
+        <h4>Independence Day Flash — 30% Off, 24 Hours Only</h4>
+        <p>Goes live at midnight July 4th. Send Email 4 (Happy 4th, 30% off, today only). Post the Independence Day content. Turn on a countdown timer. Close at midnight. This is your mid-campaign spike. Max out ad spend today.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-blue" style="font-size:8px;">JULY 5-11</div>
+      <div class="tl-content">
+        <h4>Anniversary Build — Week 2</h4>
+        <p>Continue the email cadence. Shift all social messaging to "our anniversary is July 13th" countdown. "8 days. 7 days. 6 days..." Post the social proof email, goat milk feature, and the final-week urgency reminder. Preview that something bigger is coming on the actual birthday.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-sky" style="font-size:8px;">JULY 10</div>
+      <div class="tl-content">
+        <h4>Final Countdown Email + Last-Push Ads</h4>
+        <p>Send Email 7 — "3 days until our anniversary." Increase ad frequency by 20%. Add urgency language sitewide. Tease the July 13th birthday offer. "Our biggest offer comes on our birthday. Three days."</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-green" style="font-size:8px;">JULY 13</div>
+      <div class="tl-content">
+        <h4>Anniversary Day — The Finale</h4>
+        <p>Send Email 8 the morning of July 13th. 30% off + free shipping + free anniversary insert in every package. Post the anniversary celebration content. Announce the giveaway winners. Max out ad spend one final time. Close everything at midnight. This is the emotional peak of the entire campaign.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item">
+      <div class="tl-dot tl-dark" style="font-size:9px;">JULY 16</div>
+      <div class="tl-content">
+        <h4>Campaign Wrap + Thank You</h4>
+        <p>Send Email 9. Restore homepage to normal. Compile all UGC for ongoing use. Pull analytics: which emails performed, which bundles sold, which ads had the best ROAS. Document everything for next year's campaign. Request reviews from everyone who ordered during the campaign.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 16: FINAL RECOMMENDATION
+       ============================================================ -->
+  <section class="section" id="s16">
+    <div class="section-header">
+      <div class="section-num num-green">16</div>
+      <div>
+        <div class="section-title">Final Recommendation</div>
+        <div class="section-desc">The strongest direction, best offer, best bundle, best headline, and first 10 tasks</div>
+      </div>
+    </div>
+
+    <div class="card dark-card">
+      <h3>The Recommended Campaign Direction</h3>
+      <p>"Ten Years. All American." as the campaign name and hero headline. "Proudly American. Ten Years Strong." as the tagline underneath. July 4th is Act 1. July 13th is the emotional finale. Two milestones, two sales spikes, two moments tied together by ten years of farm integrity. Lead with pride. Sell through story. Close with the biggest offer of the year on the day that actually matters — your anniversary.</p>
+    </div>
+
+    <div class="card-grid" style="margin-top:14px;">
+      <div class="card winner-card">
+        <h4>Best Offer Structure</h4>
+        <p><strong>25% off sitewide</strong> July 1-12 with free treats at $65+.<br>
+        <strong>30% flash on July 4th</strong> only — declare independence, one day.<br>
+        <strong>30% + free shipping + free gift card on July 13th</strong> — the anniversary finale. The biggest day. The emotional payoff that rewards everyone who waited.</p>
+        <p style="margin-top:8px;"><strong>Lead code:</strong> <span class="promo-badge" style="font-size:12px;padding:6px 12px;">FARMINTEGRITY25</span></p>
+      </div>
+      <div class="card hero-card">
+        <h4>Best Bundle</h4>
+        <p><strong>The 10-Year Anniversary Bundle</strong> in the kraft box with the navy belly band and insert card. This is the emotional centerpiece of the campaign. Photograph it beautifully. Feature it in every email, every ad, every social post. Make it feel like the one thing that only exists in July 2026.</p>
+      </div>
+    </div>
+
+    <div class="highlight-box">
+      <h3>Best Headlines — Ready to Use</h3>
+      <ul>
+        <li>"Ten Years. All American." (Campaign name — OpenSans Cond Bold, all-caps, white on navy)</li>
+        <li>"Proudly American. Ten Years Strong." (Campaign tagline — Always Together font, Picton Blue)</li>
+        <li>"A Decade of Farm Integrity." (Brand statement — Always Together font)</li>
+        <li>"Ten years. Zero shortcuts." (Trust message — OpenSans Cond Bold, white on navy)</li>
+        <li>"Declare independence from mystery ingredients." (July 4th email + ad)</li>
+        <li>"We know every ingredient by name. Do you?" (Direct response ad)</li>
+        <li>"Simple nutrition. Pure results." (Your own brand tagline — already in your style guide)</li>
+        <li>"Today we turn ten. Shop like it." (July 13th subject line)</li>
+      </ul>
+    </div>
+
+    <h3 style="font-family:'OpenSansCond',sans-serif;font-size:20px;color:var(--port-gore);text-transform:uppercase;letter-spacing:0.04em;margin:24px 0 16px;">Your First 10 Tasks — Do These Now</h3>
+    <div>
+      <div class="priority-item">
+        <div class="priority-num">1</div>
+        <div class="priority-content">
+          <h4>Lock in "Ten Years. All American." as your campaign name</h4>
+          <p>Your campaign name is confirmed. Your tagline is "Proudly American. Ten Years Strong." Write both down. They guide every creative decision for the next 6 weeks.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">2</div>
+        <div class="priority-content">
+          <h4>Create all 5 promo codes in Shopify today</h4>
+          <p>FARMINTEGRITY25 (25% off, July 1-12), JULY4SBF30 (30%, July 4 only), TENYEARS30 (30%, July 13 only), DECADE10OFF (10% for email pop-up), NEWTOSBF ($10 off first order). Set exact expiration dates.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">3</div>
+        <div class="priority-content">
+          <h4>Order your bundle box supplies this week</h4>
+          <p>Kraft boxes from Uline or Nashville Wraps. Navy tissue paper from Amazon. Navy grosgrain ribbon. Get the belly band file designed and to a printer — this has the longest lead time.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">4</div>
+        <div class="priority-content">
+          <h4>Design the homepage hero banner</h4>
+          <p>Most visible piece of the campaign. Port Gore navy panel + farm photography. Headline: "Ten Years. All American." Tagline: "Proudly American. Ten Years Strong." OpenSans Cond Bold for the headline. Always Together font for the tagline in Picton Blue. Done before anything else launches.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">5</div>
+        <div class="priority-content">
+          <h4>Build the Anniversary Collection in Shopify</h4>
+          <p>Create all bundle products. Write descriptions using the copy in Section 3. Set up "The Anniversary Collection" page. Make the 10-Year Bundle the first tile.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">6</div>
+        <div class="priority-content">
+          <h4>Load all 9 emails into your email platform</h4>
+          <p>Schedule them. Test every one on mobile before scheduling. Set up the July 4th and July 13th sends as high-priority with maximum send time optimization turned off — you want these to land in the morning.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">7</div>
+        <div class="priority-content">
+          <h4>Design 5 priority social posts this week</h4>
+          <p>Campaign reveal graphic. Goat milk post. Ingredient shot. July 4th graphic. Anniversary bundle flat lay. Get these done first so you're never scrambling. Everything else can follow.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">8</div>
+        <div class="priority-content">
+          <h4>Send retailer emails now — before the campaign launches</h4>
+          <p>Use the template in Section 12. Retail partners need lead time for ordering, displays, and staff awareness. Get them bought in before July 1st.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">9</div>
+        <div class="priority-content">
+          <h4>Build and test the announcement bar and pop-up</h4>
+          <p>Both go live July 1st. Have them built, tested on desktop and mobile, and ready. Make sure FARMINTEGRITY25 auto-applies if your theme supports it.</p>
+        </div>
+      </div>
+      <div class="priority-item">
+        <div class="priority-num">10</div>
+        <div class="priority-content">
+          <h4>Film a 30-second anniversary thank-you video</h4>
+          <p>On-farm if possible. Authentic, unscripted, real. Use it as a TikTok, a Reel, an email embed, and a July 13th post. The most powerful thing you can produce for this campaign is a genuine human moment. Real beats polished every single time.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SECTION 17: AI IMAGE PROMPTS
+       ============================================================ -->
+  <section class="section" id="s17">
+    <div class="section-header">
+      <div class="section-num num-navy">17</div>
+      <div>
+        <div class="section-title">AI Image Prompts</div>
+        <div class="section-desc">Detailed generation prompts using only your brand color palette and visual direction</div>
+      </div>
+    </div>
+
+    <div class="card hero-card">
+      <h3>Style Foundation — Apply to Every Prompt</h3>
+      <p>All images: cinematic, golden hour warm light, editorial pet food photography, premium clean Americana aesthetic, real surfaces (weathered wood, stone, linen, kraft paper, dark navy fabric), color palette limited to deep navy #1D1A4D, Bay of Many blue #2D3C88, sky blue #52A6DA, dark Killarney green #2C673D, white #F9F9F9, and near-black #2D2D2B. Film grain. Rich shadows. Never cartoon. Never neon. Never bright red-white-blue firework aesthetic.</p>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 1: Hero Product Scene</h4>
+      <div class="copy-box">"Editorial premium pet food photography, freeze-dried dog food product bags arranged on a weathered oak farmhouse table, warm afternoon golden hour light entering from a window at left, deep navy blue shadows at right, navy blue linen fabric draped softly in background, kraft paper and dried grain sprigs as minimal props, color palette: deep navy blue, near-white natural surfaces, dark wood grain, natural food tones, cinematic depth of field with soft bokeh background, photorealistic, 4K quality, no text, no cartoon elements, premium agricultural brand aesthetic"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 2: Farm Integrity Scene</h4>
+      <div class="copy-box">"Cinematic wide-angle landscape photograph of a pastoral American farm at golden hour, rolling dark green fields (Killarney green tones) soft in the background, two white goats grazing naturally in the foreground, warm amber sunlight casting long shadows, clear deep blue sky, wooden fence post at right edge, no people, no text, photorealistic film grain aesthetic, color palette: deep navy sky, dark Killarney green fields, white animals, warm earth ground tones, cinematic landscape photography, editorial agricultural brand"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 3: Anniversary Bundle Box</h4>
+      <div class="copy-box">"Luxury product photography, a natural kraft gift box on a dark navy blue linen surface, wrapped with a deep navy blue grosgrain ribbon tied in a bow, navy blue tissue paper visible inside, a handwritten-style card leaning against the box, freeze-dried pet food product bags arranged elegantly beside the box, warm window light from upper left, soft deep shadows, color palette: kraft tan natural tones, deep navy #1D1A4D, near-white alabaster #F9F9F9, sky blue accents #52A6DA, no text overlay, photorealistic editorial style, 4K, premium pet brand anniversary aesthetic"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 4: Happy Dog Scene</h4>
+      <div class="copy-box">"Authentic lifestyle photography, a happy golden retriever looking up excitedly at a person's hand holding a freeze-dried treat, warm natural outdoor light, soft Killarney green farm background in bokeh, genuine dog excitement and joy visible, freeze-dried treat detail visible, color palette: warm golden dog fur, deep green background bokeh, natural earth tones, photorealistic, no staged stock-photo feeling, candid authentic moment, film grain, no text, no cartoon elements"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 5: July 4th Farm (Tasteful, Not Cheesy)</h4>
+      <div class="copy-box">"Cinematic photograph, a small American flag in weathered wood set in a dark Killarney green farm field, golden sunset light, deep blue sky (#1D1A4D tones) with warm amber light breaking through clouds on the horizon, a medium-sized dog in the mid-background running freely across the field, no fireworks, no cartoon elements, no bunting, no clipart, color palette: deep navy sky, dark green field, warm golden hour light, natural wood tones, near-white dog, photorealistic editorial landscape, peaceful and quietly patriotic, 4K, premium brand aesthetic"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 6: Ingredient Close-Up</h4>
+      <div class="copy-box">"Extreme macro food photography, freeze-dried meat and vegetable pieces scattered artfully on a dark weathered navy-toned wood surface, each piece showing natural texture and rich color, warm raking side light creating strong depth and shadow from left, color palette: deep dark wood #2D2D2B tones, warm golden light, natural food colors (deep red meat, dark green herbs), no white background, photorealistic premium food styling, 4K quality, editorial pet food magazine aesthetic, no text"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 7: Homepage Hero Composite</h4>
+      <div class="copy-box">"Split-composition editorial photograph for a premium pet food brand, left half: pastoral American farm at golden hour — rolling dark green fields, clear deep blue sky, warm amber horizon light, goats in soft focus, right half: a seamless transition to a deep Port Gore navy #1D1A4D flat color panel, the two halves blending through a soft vignette at center, overall color palette strictly: deep navy, sky blue accent, dark Killarney green, warm earth tones and near-white, photorealistic, cinematic, high-end food brand aesthetic, no text, 16:9 widescreen"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 8: Anniversary Typography Art</h4>
+      <div class="copy-box">"Minimalist premium editorial design, the large number 10 as a background typographic element at very low opacity on a deep Port Gore navy #1D1A4D background, centered layout with a freeze-dried pet food product image in warm light, horizontal thin white rules above and below a headline text area, small SBF badge crest element in the center, color palette strictly: Port Gore navy #1D1A4D, Picton Blue #52A6DA, Alabaster white #F9F9F9, Bay of Many blue #2D3C88, no warm yellows, no gold, no red, elegant heritage restraint, premium anniversary brand design, no cartoon elements"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 9: Cat with Freeze-Dried Food</h4>
+      <div class="copy-box">"Authentic lifestyle photography, a beautiful tabby or gray cat looking intently at a small premium freeze-dried food bowl on a navy blue linen placemat on a dark wood surface, natural window light from the left, shallow depth of field with the cat's whiskers and the bowl in sharp focus, background soft blurred in deep navy and dark green tones, color palette: dark navy wood tones, natural gray and white cat fur, Alabaster bowl, warm window light, photorealistic, no staged feeling, genuine candid moment, film grain aesthetic, no text"</div>
+    </div>
+
+    <div class="card">
+      <h4>Prompt 10: The Empty Bowl</h4>
+      <div class="copy-box">"Premium product lifestyle photography, a ceramic dog bowl that has been completely licked clean sitting on a dark weathered wood surface with deep navy undertones, a few freeze-dried treat pieces scattered beside it, the bowl as the hero element — entirely clean, the story of enthusiastic eating told through emptiness, warm golden side light from the left, deep shadow at right, color palette: near-black dark wood, white ceramic bowl, natural food piece textures, warm amber light, photorealistic editorial pet food brand photography, no text, film grain aesthetic"</div>
+    </div>
+
+    <div class="green-box">
+      <h3>Lighting + Composition Rules (All Prompts)</h3>
+      <ul>
+        <li><strong>Always:</strong> Warm side lighting from the left (3/4 position). Golden hour or soft window light quality.</li>
+        <li><strong>Always:</strong> Real natural surfaces. Never white seamless backgrounds for campaign content.</li>
+        <li><strong>Always:</strong> Shallow depth of field. Subject sharp. Background soft bokeh.</li>
+        <li><strong>Always:</strong> Colors strictly limited to Port Gore navy, Bay of Many blue, Picton Blue, Killarney green, Alabaster white, and Mine Shaft near-black.</li>
+        <li><strong>Never:</strong> Overhead flash. Bright red-white-blue patriotic overload. Cartoon elements. Neon. Overly saturated. Gold or yellow tones.</li>
+        <li><strong>Emotional tone:</strong> Warmth, trust, farm integrity, a decade of confidence. Something that earned its place, not something that's selling.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <div style="text-align:center; padding:40px 0 20px; border-top:2px solid rgba(0,0,0,0.08); margin-top:48px;">
+    <div style="font-family:'OpenSansCond',sans-serif;font-size:20px;color:var(--port-gore);font-weight:700;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:6px;">Shepherd Boy Farms</div>
+    <div style="font-family:'AlwaysTogether',sans-serif;font-size:20px;color:var(--bay-of-many);margin-bottom:6px;">Proudly American. Ten Years Strong.</div>
+    <div style="font-family:'OpenSansCond',sans-serif;font-size:11px;color:#aaa;letter-spacing:0.12em;text-transform:uppercase;">July 4 – July 13, 2026 | 10-Year Anniversary Campaign | shepherdboyfarms.com</div>
+  </div>
+
+</main>
+</div>
+
+</body>
+</html>
